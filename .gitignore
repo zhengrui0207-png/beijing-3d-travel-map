@@ -54,6 +54,12 @@ temp/
 *.tar.gz
 public/assets/*.glb
 public/assets/**/*.glb
+public/assets/*.png
+public/assets/**/*.png
+public/assets/*.jpg
+public/assets/**/*.jpg
+public/assets/*.webp
+public/assets/**/*.webp
 *.osm
 
 # 地理构建数据（构建输入与中间产物，不进 git）
