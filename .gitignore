@@ -48,6 +48,7 @@ __pycache__/
 # 临时
 tmp/
 temp/
+output/playwright/
 
 # 模型与贴图（随 Release 分发，不进 git）
 *.zip
