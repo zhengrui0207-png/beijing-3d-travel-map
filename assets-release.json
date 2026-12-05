@@ -5,8 +5,8 @@
     {
       "name": "beijing-models.tar.gz",
       "optional": false,
-      "bytes": 538723815,
-      "sha256": "62ec04042eb0913faefd56ce3f7e3a4632a0a86063ea765dadcdeb0655b2c369",
+      "bytes": 305856534,
+      "sha256": "98114b689ca02dec0268e271b366531f03eeb38ded949c9fdfce06718069653d",
       "files": [
         {
           "path": "public/assets/art-detail/art-detail.glb",
@@ -90,8 +90,8 @@
         },
         {
           "path": "public/assets/beijing.glb",
-          "bytes": 41944528,
-          "sha256": "1e0135468eea8f50653301b526c7ed9ed226be3350d20201cd5cb6cfcb8b508f"
+          "bytes": 1733136,
+          "sha256": "1614d47467c4ce54bfd6550a1b0ffbc313a0688317361d8eebcde643b5279489"
         },
         {
           "path": "public/assets/cartographic/botanical-tree.glb",
@@ -160,33 +160,13 @@
         },
         {
           "path": "public/assets/palace/central-high-taihe-v2.glb",
-          "bytes": 26508696,
-          "sha256": "3a3a570d8f828dea4dce78aeed2e4c587b978542efea5c8ff7c2add9d2b6e67a"
-        },
-        {
-          "path": "public/assets/palace/central-high-taihe.glb",
-          "bytes": 26508696,
-          "sha256": "019286db82f7ca619f5ce102c1a07634c75425a7d8743356c0f089b134684756"
-        },
-        {
-          "path": "public/assets/palace/central-high.glb",
-          "bytes": 26504600,
-          "sha256": "753b651b3ba4b71f8964378e3a3803277cefe0e20a71e286089a9752a0f44ec9"
+          "bytes": 1677520,
+          "sha256": "f6ab198ea69f81a1e5b53352cf9a7f440faca13bac55286849f329a61aedc140"
         },
         {
           "path": "public/assets/palace/central-medium-taihe-v2.glb",
-          "bytes": 9811048,
-          "sha256": "84962b4cb3397115f0e4cd0bd01bc49a45dab0fc46c534540623872e22b15c8c"
-        },
-        {
-          "path": "public/assets/palace/central-medium-taihe.glb",
-          "bytes": 9811048,
-          "sha256": "84962b4cb3397115f0e4cd0bd01bc49a45dab0fc46c534540623872e22b15c8c"
-        },
-        {
-          "path": "public/assets/palace/central-medium.glb",
-          "bytes": 9807240,
-          "sha256": "3c3864bfb5d4556546602068f42f652e97249fe7b7f2db76088fc97cf56b2939"
+          "bytes": 676972,
+          "sha256": "ffa190479600b8dcc30eb4a07488acf377f60730f26c9482a608aa3bcfbf5ea1"
         },
         {
           "path": "public/assets/palace/courtyard-stone.png",
@@ -195,13 +175,13 @@
         },
         {
           "path": "public/assets/palace/east-high.glb",
-          "bytes": 20622340,
-          "sha256": "c966dcbd0daa803cb0a593992925e44579636758ef160397cec28505dae1a729"
+          "bytes": 1640880,
+          "sha256": "bfe9d3581206324d76dfb0c2783cf0735e3323eded2252286549ed8cbf10acfe"
         },
         {
           "path": "public/assets/palace/east-medium.glb",
-          "bytes": 5086816,
-          "sha256": "11cf11d8268ab29226693807d1fe995f8586eb03eb56ca6bdd56365525c6baa8"
+          "bytes": 503744,
+          "sha256": "347c75732d72e08f6d6cd4857eb9c9531e7a23fae5c134e4fa58e12c7606aaab"
         },
         {
           "path": "public/assets/palace/foliage.png",
@@ -220,33 +200,33 @@
         },
         {
           "path": "public/assets/palace/north-central-high.glb",
-          "bytes": 13516480,
-          "sha256": "6843272b2b9fe3cb66c30622af078e2732672054b4f23fed20ed4d0ec4b37dda"
+          "bytes": 1040116,
+          "sha256": "87ad3068d3eb5225aa22aeac426508c47ef8c790f3c9b52e3ccdf097e066cb08"
         },
         {
           "path": "public/assets/palace/north-central-medium.glb",
-          "bytes": 4483748,
-          "sha256": "8c3fb6d8e2b15d69f12984e3a28b39737cb7dd1874db95d572d5cb0517f4dbd0"
+          "bytes": 412764,
+          "sha256": "fd9093a0ff9f4bd1e4a7467a968bb387df5aec96a2799140aa6cf0af69ec9f94"
         },
         {
           "path": "public/assets/palace/north-east-high.glb",
-          "bytes": 21968760,
-          "sha256": "cf61087012ee8e5a0d567964d32c7208c01a82b73bf6af185e5ee05e340dd461"
+          "bytes": 1634248,
+          "sha256": "58f55868d4025e7a19e70b5bc6fecf9fbf40ee36037253f4b1878dd5bc9f441b"
         },
         {
           "path": "public/assets/palace/north-east-medium.glb",
-          "bytes": 4736040,
-          "sha256": "02b5cde3aa73303ebb444fc170252a301ce080a2ea27420ee524b6fc97996c3e"
+          "bytes": 449776,
+          "sha256": "7970eed4d99050e94d2ab39909295c0e8579d041cc0f483c279f8cc34b509f70"
         },
         {
           "path": "public/assets/palace/north-west-high.glb",
-          "bytes": 17851952,
-          "sha256": "d78859170cffa982c5bcbc869bb5474af35d2068f48144304a0a45b7ef711021"
+          "bytes": 1366428,
+          "sha256": "03c3f2e8f2f0f355cbe335b66e8f217c6cabb13e75c1720ece9b0b2991d846ae"
         },
         {
           "path": "public/assets/palace/north-west-medium.glb",
-          "bytes": 3063208,
-          "sha256": "0454aec2ff88f9a22859d54d84b151c4917b5907268049236f2f854a82f94c6d"
+          "bytes": 331272,
+          "sha256": "8b43a9b1ae7f89e3fb8f0f781c8d0bb282481db107d4061846d596d51628161a"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-0.glb",
@@ -255,108 +235,103 @@
         },
         {
           "path": "public/assets/palace/roof-tiles-0-1.glb",
-          "bytes": 4091584,
-          "sha256": "b3f16e57eb799ae02556ab87d052396c1583ec93fba3a4cee2efeb1d84bca036"
+          "bytes": 421268,
+          "sha256": "48120317b8455eefcb8e9b2f92165ad08784b6399b08b6ecf7fb25a2cc17d561"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-10.glb",
-          "bytes": 1567748,
-          "sha256": "99bef2d7573fd8c3abbb9b7a21a4d2b142e1c6659d8459cf3612c5a106465576"
+          "bytes": 183092,
+          "sha256": "ce2372ce638d8c29f06f5705e693627a0f67eb8daeb57b4223995536ee0995a5"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-2.glb",
-          "bytes": 3146608,
-          "sha256": "b162e17830757ff29e1f14be3a863143a7a2f929e722b43e8d442531b273aa4f"
+          "bytes": 315048,
+          "sha256": "d7025f2b3686b83ea7e9236a710f6434cf29f2da1ce5e6afde0f8e31fae4d568"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-3.glb",
-          "bytes": 3505748,
-          "sha256": "19247116da5db4251be2b2803be92ae97dbaa78b378d93507d36be6b65ab153d"
+          "bytes": 356756,
+          "sha256": "1ad4f745008718ac5474e39256affcfe7c177778dee979912967a68ddc75510e"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-4.glb",
-          "bytes": 1539596,
-          "sha256": "40e6ef827c9d117d9727f9ee9c7e7882f4a837f739da32a1224a20b03c6a3e36"
+          "bytes": 180064,
+          "sha256": "f9cd02c32141b4b071d848ea69d9c7f7fc9e8af7473933ba3ddc9098e7aed8bd"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-5.glb",
-          "bytes": 4389620,
-          "sha256": "d7d21edd7edfc699ea65e506c4e48381819cdc3f559d11d9dcfe95a25f7785a7"
+          "bytes": 427568,
+          "sha256": "76b3ad20321a0ba9f9d4db391dd49d51b8628506c919235aa5cf8f4f6d6d20e4"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-6.glb",
-          "bytes": 2100284,
-          "sha256": "27991f46f2104a4418dd74e412af99f6a37931396a9e08d32cc3fadf5611c137"
+          "bytes": 235900,
+          "sha256": "985f5660325009b0e922262407caf0c08343a10e3b3bbe1261f744e1b54eee48"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-7.glb",
-          "bytes": 3638492,
-          "sha256": "042c630e7a71af00d7ac3221ba8609c2a8c0dea4c5aa75420c99fec2308c7a00"
+          "bytes": 357216,
+          "sha256": "5b3e2f4b4ff1e0c387035da131648aa1a9d2234b7920159fdadc8ccc75d9f517"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-8.glb",
-          "bytes": 2563468,
-          "sha256": "2a7bbc0007b00702101a129dbaf347726153871602a68056cab3c08157a11ce2"
+          "bytes": 308484,
+          "sha256": "1408a59725b882df45fa749a6f41ffb5177a61a0f649429e4858ed92054957e1"
         },
         {
           "path": "public/assets/palace/roof-tiles-0-9.glb",
-          "bytes": 4210220,
-          "sha256": "a5d8187fcc5a7a08f9975ff053a8a62859b63c346147b7f8fd4e399dab0caefd"
-        },
-        {
-          "path": "public/assets/palace/roof-tiles-1-0.glb",
-          "bytes": 4698456,
-          "sha256": "515d27a735c7ca9fafd96eac3e239a0b83194eb18568245a34b264ce2a5626b9"
+          "bytes": 412536,
+          "sha256": "d60edfb3b4e5bea2d9961e2f7407680f0aaaf97f9957b838fb4b6d2098b4ab7e"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-1.glb",
-          "bytes": 5148504,
-          "sha256": "27bdca09e55f2e20c831f98a552365cf55eec6582bd2f61a90693b564f639fff"
+          "bytes": 471028,
+          "sha256": "ed07e53f220cfa9e5a5a896ca910513b999501e81d347fa6e4c60bef807f00ba"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-10.glb",
-          "bytes": 1697600,
-          "sha256": "ca0db0b16a4e0552a17d4323d5dbf3e7fb2873855a7680ebc1bf2d8fedccadd1"
+          "bytes": 200080,
+          "sha256": "2b7b7ace932344ac5953018c96c6f51f076b6611ab05f54d0b2ebfdb87403464"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-2.glb",
-          "bytes": 1881736,
-          "sha256": "fdbd028a7fc595d517cae6f9e79a5d210be2193e1e4158bbcb757ba3d742bb3b"
+          "bytes": 212180,
+          "sha256": "cecdebf75b787cd1252febff082447c1c64ebf0750b058c1abe9bb528cfe6825"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-3.glb",
-          "bytes": 3563444,
-          "sha256": "60d7897c037a277eece9b50422e0e2f7760e337d334b40762ba2e37c9a70dd2c"
+          "bytes": 360996,
+          "sha256": "2fbca14af6dbe0f44b38de171459a5c3b3fea9ae67284a4f19a91ba7fc0c2f82"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-4.glb",
-          "bytes": 943500,
-          "sha256": "20d97afb9bc65eb7aca616413c3b43de26354ff7cf0671de53a2983cd835f3aa"
+          "bytes": 110788,
+          "sha256": "d7be0d06c5932f015592949ddc7a01d4918f9033e7eaf8e0a730056eff4fa348"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-5.glb",
-          "bytes": 2055028,
-          "sha256": "8436673b850d5793aa262f8a6b54fc940aab198f0528f4131a9d8cc816620f87"
+          "bytes": 250160,
+          "sha256": "481b963190eb88d485504d5ecdce1f7e63cc92a629b84753f1acd95fe627d979"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-6.glb",
-          "bytes": 4216292,
-          "sha256": "4650e26318ac92f07053da144928a72b185a8e42223771f17431b664f4ebcca7"
+          "bytes": 435608,
+          "sha256": "57595ff52c4cb0fc1f613031d0fd0e9c75f0bdb311fc2c5c328094bf4c71aec8"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-7.glb",
-          "bytes": 6201148,
-          "sha256": "8804207eb8d537e89497859d5d083d61c50c35640e1b2993b5f56f089ffa1951"
+          "bytes": 619924,
+          "sha256": "568675f7b9c159d4df9d6111e8d7968fdf3095d5549f3e3da4472a8354beb1a4"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-8.glb",
-          "bytes": 4578312,
-          "sha256": "643b6c7f957e7607eafcc0aa9b2c25c2890cc645cb91fd2601efed9a8e502383"
+          "bytes": 473976,
+          "sha256": "5948b7b79dd2b0c9cc3da9abc776355fa71b7b55e51249491a9309e9c931d3a6"
         },
         {
           "path": "public/assets/palace/roof-tiles-1-9.glb",
-          "bytes": 4905676,
-          "sha256": "2e4300c5a58d3afcadb6dc6d4c7d6a2570d0b036ab716dc86a5b341c7b8b0c7f"
+          "bytes": 495604,
+          "sha256": "c8e4037f2ca24bdfe7b2133d2fff0dac4a1ab4b7b4b91b87ddd6a476da8602c3"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-0.glb",
@@ -365,228 +340,218 @@
         },
         {
           "path": "public/assets/palace/roof-tiles-2-1.glb",
-          "bytes": 3774160,
-          "sha256": "8f54a2552d27fd840079ee93febfb8566ff3b3378d14f655441cb7e739674ac3"
+          "bytes": 377912,
+          "sha256": "7cd9c8f6a466f2fa2d07e74dc157cdf190eee3b9eb0a9ca4f3b632641059851b"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-10.glb",
-          "bytes": 7339996,
-          "sha256": "5e6ba5bed8e623bd8b2e00e090189eee943ec2acc55dfa357630b31cd9637790"
+          "bytes": 673172,
+          "sha256": "21851eed78c15a0bd7221f470c3a4569b44e674926e89fa04febe84a07dc24a5"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-2.glb",
-          "bytes": 2406688,
-          "sha256": "1004a1b84a01fcce7fcd6793285c0b9d0a53ad2784521e52150dbab44898a81a"
+          "bytes": 288196,
+          "sha256": "13fafe20419be0ce932affaf11ad5df207b69fc24efd2d8f9faadf86b5aa0387"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-3.glb",
-          "bytes": 2106332,
-          "sha256": "9b74e73b6adc96664358aa3554b3b7bee375638ae8d6720d64374b8bd0d70a9b"
+          "bytes": 254120,
+          "sha256": "da13b5e1a5910c52ad600b8a6c19e5979ad0b5f9c674c4b01816ff8bfd5d446c"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-4.glb",
-          "bytes": 2244356,
-          "sha256": "dc0b6f9feff4aadd070cabb3fb059ea0c59975440d5fd5d67641c61d65b89b5a"
+          "bytes": 270868,
+          "sha256": "af14f84a39e32d7baab53f969f8c3a9c12cd2782e848605bb16ee9ee246d12b2"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-5.glb",
-          "bytes": 4381872,
-          "sha256": "8f49a63c26e134634db352135838b08e19ff801315848b8d5a0e29afd85f6562"
+          "bytes": 436872,
+          "sha256": "d19d0906d2f84e4acfae348c87c0fcaa7838b920d50f10e38139a2ca33481c3b"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-6.glb",
-          "bytes": 4762252,
-          "sha256": "2877bc4b354af19d735af580701504fc35e6aca1e0b630f59dd8922ba17ab2d1"
+          "bytes": 490628,
+          "sha256": "e587db66f01517311493a6f1ac470ff0ebbe36c256c353fdb31e030127e72214"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-7.glb",
-          "bytes": 11511508,
-          "sha256": "c8b9e6767f201b4c10acc1923265deca0fe5e3e033ad94daebc45ae0a8ccef3e"
+          "bytes": 1135512,
+          "sha256": "19d6303f87cef65b742e02a68dc5605ac51fb1ae56e6e67d56636778c386e943"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-8.glb",
-          "bytes": 8499580,
-          "sha256": "4788bd462476f53b3ee0c5e83f6e57ce843cfd97bfbfd26d09cc2872fdc32a92"
+          "bytes": 858264,
+          "sha256": "3852d1ed01b8d27ebd73227d6199ca73ba65974a8192abf52ef786276735d086"
         },
         {
           "path": "public/assets/palace/roof-tiles-2-9.glb",
-          "bytes": 9266016,
-          "sha256": "b24380565a9f9b792c79a450a254b59819c8a1e532c77fee0a9ee45095134643"
+          "bytes": 929792,
+          "sha256": "341cefba1510473dab889071b6f677772f978c16f28b5ca0cc0644d9a0a177ac"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-0.glb",
-          "bytes": 2562668,
-          "sha256": "6bee2f975b8ea06fb0577c0d0b25775d11156030ba2a86a8fdd1a73c3ebcd5b8"
+          "bytes": 263364,
+          "sha256": "a2dca11fb24ed7f4420ffaad9167be52b0e39226f1d95d9d0e347731315ca429"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-1.glb",
-          "bytes": 5768904,
-          "sha256": "5740c54938b3f42c4d74269d758647da9e40f60baa9c81240fab0fb14fe6f079"
+          "bytes": 490904,
+          "sha256": "bdd99f0aea2f5c1991b1cbed4480e35a089036cc3e7f98083da43ced5d584d26"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-10.glb",
-          "bytes": 4624440,
-          "sha256": "8659535953a9660f98eb9031cb5ce7f227c930e70960cfb9bd0d719909a649aa"
+          "bytes": 450232,
+          "sha256": "48810576050c920c4da9c0fc7f4cd9333d541415ad90c6e9301982b42bc986ce"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-2.glb",
-          "bytes": 3233308,
-          "sha256": "4c039139b833cceeeab4d7f24c27fbc3a4538367ea521617804d23a2a6ace3c3"
-        },
-        {
-          "path": "public/assets/palace/roof-tiles-3-3.glb",
-          "bytes": 14437372,
-          "sha256": "a2a289be3b0993a7c2765d2611ad03aa3f328e98b0d7ad660846062fe6d88e4a"
+          "bytes": 302344,
+          "sha256": "ec3dd55c3fa26d1abbf5ff323c6065c666835a0601952936b5414ba88511e8b5"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-4.glb",
-          "bytes": 834052,
-          "sha256": "444cb54c9be2dc4e59bfe6de0340bdf0c03f7d2f4d0fa3706f4bfa4d09bbd49b"
+          "bytes": 90920,
+          "sha256": "57636b9f7e94ea216736a3666a33bbdd5c604aa7089ffd15cd5c4aaa09cf9d5a"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-5-taihe.glb",
-          "bytes": 2724956,
-          "sha256": "2845f63659b4a4212d8837c311752aaa9cbb65d85488d8a4a9ede1043b6e8359"
-        },
-        {
-          "path": "public/assets/palace/roof-tiles-3-5.glb",
-          "bytes": 3302428,
-          "sha256": "4aeec510eccde827ad779a717a93d4a5869d69668993c6a6762e756256af9d9a"
+          "bytes": 301020,
+          "sha256": "096968ed2f124bc57b334525ce306b180be97c9d40f20083d2be3c1f094f4240"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-6.glb",
-          "bytes": 2348364,
-          "sha256": "abcf835bb150249dbbe7d3bfd279c1ac2ebbe1ed4534b8b8cc1bdc045086ab65"
+          "bytes": 243424,
+          "sha256": "7bdb0a33f7c9254a6fdbf52379dc32078ee11eb9c912858992ffa60c7c200f96"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-7.glb",
-          "bytes": 4131620,
-          "sha256": "d7cf7f61002350833830cef1fdfba59b716adce97ee44aae1b9fe53e64188aae"
+          "bytes": 427148,
+          "sha256": "a8c60c532cb1da8fc2a73da4bac85d609186f9ce4222be54575a1d20541ecf68"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-8.glb",
-          "bytes": 11498928,
-          "sha256": "ea36a1812367595dc8ba656276b833d239e80cc5cdfdb032943c311249d50438"
+          "bytes": 1116816,
+          "sha256": "83a95341919c5fa7718ef904278addd546a378f018ae4b043887dee26eb25704"
         },
         {
           "path": "public/assets/palace/roof-tiles-3-9.glb",
-          "bytes": 5243352,
-          "sha256": "d313b3636a44c499b8d246056a56140740a17d189a3eda1146cb3c53c2d0c2bd"
+          "bytes": 530840,
+          "sha256": "121dda4f7c8f68db216d5b87ce2bce1c42a086cdff70f032f64deeb596d95c8c"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-0.glb",
-          "bytes": 2584220,
-          "sha256": "4cbe886b780dd6a672372db4103a6f15bd89867d4dc994e889b7441a260134e8"
+          "bytes": 269604,
+          "sha256": "6d1a5bd421bec745961df7945eea8d2fe3bed5bf7b19a57d432aed19c5042a13"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-1.glb",
-          "bytes": 2401016,
-          "sha256": "ec9410a829a6864b5cb9ffdf3c72e3845797ce8b5e121c34ff372efd244731ad"
+          "bytes": 271396,
+          "sha256": "c241ea57f70dda2e4c599d0556eca52e793d1c33689a792182518bb9ecdfc581"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-10.glb",
-          "bytes": 7554604,
-          "sha256": "d8566b5e36eb57a7d493429389bb16d889bb6d1b2854abe6f464db19c7c57bef"
+          "bytes": 695104,
+          "sha256": "fbacc9bf5ec30389ae87007a75cc323c8677cf382ff858848d3ba4b250336840"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-2.glb",
-          "bytes": 4543516,
-          "sha256": "1e2da80ee1fdcc26a8680a2226b5c327b7bd2f522ccd46e5cc808121315fac5f"
+          "bytes": 465900,
+          "sha256": "82872221f34486d642f56628ac4b1cd368ea1989ed7d07e647ee5d3902754e73"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-3.glb",
-          "bytes": 2233408,
-          "sha256": "856d73266e5706285d485876ad50d12871bf9bd8613af329cdc5201c076149bd"
+          "bytes": 269668,
+          "sha256": "0edd35f02558085a3e5a2f26526a9459324c5240f25e05a92b8735ec554bf0e1"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-4.glb",
-          "bytes": 1947260,
-          "sha256": "2a41d52d5bf645942753f688d65b96c7cb4ac42170fc463dff606ff83315f7d6"
+          "bytes": 238188,
+          "sha256": "e2898e8c8525994f200fb6e71052a12acc36698426a6449276570e25d4c241f8"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-5.glb",
-          "bytes": 1882380,
-          "sha256": "2376d1d663a996aba1645bf118dab52f2def00e078bca366cd2098549c91e713"
+          "bytes": 188232,
+          "sha256": "4a204b332bc078e20699149c9e1224c2e74820b85e09d76f685ca9d069f93332"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-6.glb",
-          "bytes": 3859800,
-          "sha256": "fb60f5fa1edbd24141a475185b7411126213409de93f189b713b2df435f9a8c2"
+          "bytes": 399756,
+          "sha256": "21f37ba6671a159aa64946d5c1a1eddc5c04de6bad004e70a8af0b890cfcd838"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-7.glb",
-          "bytes": 10514472,
-          "sha256": "96e0f2acf1a4f660832a8d40562a95cac31046b466565f73aa5b08ba8c8a2c51"
+          "bytes": 1068212,
+          "sha256": "f9b19ac05c3b52c0f110a7c09772fa58952be6101cef9543ad3bdf12523c3cb7"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-8.glb",
-          "bytes": 12070392,
-          "sha256": "93c8942adcab9ce67e3f279744220d1b9a65c6dbb50326a02383cfe475e2636d"
+          "bytes": 1224512,
+          "sha256": "12fa2223663d2c59b151b590c07cece962cb0fff6f9b0370bc90519cf31e2c83"
         },
         {
           "path": "public/assets/palace/roof-tiles-4-9.glb",
-          "bytes": 10091928,
-          "sha256": "18dc5b4f91faedc3498a1725f9824e4cadf0a840988a68afd17cbfadfc7541b4"
+          "bytes": 1001592,
+          "sha256": "f65ae9e37fcc7181f8ec188e3c7e7c808666ea23c309dd6cd0f5ff52f9349d62"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-1.glb",
-          "bytes": 3462784,
-          "sha256": "454b58fef4bbc4a02def98eb8d9688e48326d69d44f1c847d88ea1ee84340277"
+          "bytes": 348900,
+          "sha256": "b892db64ebe7f3b494633433485128bdde46f981079127aa24aa2e6edfd34632"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-10.glb",
-          "bytes": 3792792,
-          "sha256": "59f0fd68acb6e1e0e42cb298436d905ebbd7ea18d29c2ae914872ab080357c1b"
+          "bytes": 369120,
+          "sha256": "725365f3110dd4f10fba9a1910072a8f747d2bcba565d01d46c52434f3b3dff8"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-2.glb",
-          "bytes": 1164208,
-          "sha256": "23f9466217d6cd90a791681089d7d6145ab58b4379650abe26f1f28e21f1540c"
+          "bytes": 138948,
+          "sha256": "7a6ec9ec12b809dc1984af96035c7f4bbe8bcedd9560502fb1202b07d7b07c01"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-3.glb",
-          "bytes": 1029844,
-          "sha256": "009cb12e162b6f3080b86ebb83b10d440ca3620ec9f791c5f875e03a22b94f17"
+          "bytes": 121180,
+          "sha256": "c4e2ec65ed9c8d6b362ec405bd92844018a68cd40b0e78db1f5800ab08849403"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-4.glb",
-          "bytes": 1222184,
-          "sha256": "fc5e66fb83353fbb474b7de0279c8e52a70bac5a1cead006cd10258e0eb9340a"
+          "bytes": 150012,
+          "sha256": "5d08da4d5aa99e7636bf26c8676034b9008343061e851469a1f459fbc07e17a3"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-5.glb",
-          "bytes": 3278084,
-          "sha256": "9bb04ae73763df138eca930c17a8330ef80dc90152781100c35a8b7f9f40f7c5"
+          "bytes": 328044,
+          "sha256": "759a0a5065118dee6e83f960bdc65507e71b125b253ea1819fd0c40a5289c4c2"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-6.glb",
-          "bytes": 3055652,
-          "sha256": "6f85a5c0290bbb15db086c3ea11812510b1a2bea29e9e373907803d51490563c"
+          "bytes": 286192,
+          "sha256": "4b07f3b90a53f2acff3ededcfd3855112059b1be493321526e65caa693a6891d"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-7.glb",
-          "bytes": 11417428,
-          "sha256": "5b86a514cc0ab6c7622ded10d0297f36e17668b659fc7579794e9823435c02f8"
+          "bytes": 1130448,
+          "sha256": "b79ab36f3199534b598a351aecaba66040dd4934aa832afd7efac40c8c6d467d"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-8.glb",
-          "bytes": 11856600,
-          "sha256": "b3bfefdba98def71414669696337a871ff7f6f7ad98d5bd7bc5c838ebf5760a7"
+          "bytes": 1152400,
+          "sha256": "9045e647da4612ef5a5708422918efb97e748bb85b12ce0816ea8e4e1ce177b7"
         },
         {
           "path": "public/assets/palace/roof-tiles-5-9.glb",
-          "bytes": 11239036,
-          "sha256": "34609baf4bcc9d66dc62b9e782076d908d791bdbfd098f96a3d71d5cda9202eb"
+          "bytes": 1115888,
+          "sha256": "e40f3e7bcbd195bdb2bf93042f962ae9fabf54e678f2854e937aaf027c097639"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-1.glb",
-          "bytes": 1109296,
-          "sha256": "f6746447688bea2df83b7924e63de27ef597167b2a41eaea8d15740c4136bce5"
+          "bytes": 135760,
+          "sha256": "71a3d43171c07a0cb46a81f0ca1fc7d8cedb54312ad5646c7bc3255a7da9b43e"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-10.glb",
-          "bytes": 5372716,
-          "sha256": "6e0f2c6b2e5486a4d059c1d93b065e3f4223a7e74833d0685421162317b04e6f"
+          "bytes": 529020,
+          "sha256": "93f5eba76d776fac651f49783ce1b9324623dc498ceef15acecf1d1dcad233c5"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-2.glb",
@@ -595,98 +560,98 @@
         },
         {
           "path": "public/assets/palace/roof-tiles-6-3.glb",
-          "bytes": 3368972,
-          "sha256": "4f5ddb99f387cd4617706ee4ffcd6f32fe5b425dc0deb8ef698977d0bddd5af3"
+          "bytes": 345360,
+          "sha256": "253f236ee797c482f3a04cbea531b5fa03edee97e2dbd4395e9ba0b48d4f2766"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-4.glb",
-          "bytes": 894520,
-          "sha256": "3968f0f63a43c60046d6c2b025fc3df058d3a9bc7c93e2eca299b863eb7bd503"
+          "bytes": 115704,
+          "sha256": "2b3034fb05f139be9160ec3e17f7983a7aee2379491670111a10c6c578a222ea"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-5.glb",
-          "bytes": 7697452,
-          "sha256": "7bb868b0037e3bfc61d2b5d771e4316420043a3b60cabb58ec2756dfa19ead53"
+          "bytes": 773084,
+          "sha256": "ae9b8efe4c90c14ec6b2d3ee47103ed9eb1d6d1ac0ac67bf76161328a24fbcba"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-6.glb",
-          "bytes": 5036904,
-          "sha256": "d43a7e9cf11e95af98ddc7021832578ac7fed9c6fbec705df4ca5cad9dc983bc"
+          "bytes": 490144,
+          "sha256": "2bc797356e88ac4bea44f9f98e15f373915cc37190bca6a3dac5516fc8793642"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-7.glb",
-          "bytes": 4741560,
-          "sha256": "2c7df0de78bf74eee76963585c4c9aa26b991988644328968cb8e81052ad5f35"
+          "bytes": 461748,
+          "sha256": "4669655a9d6ddfef52ac155e5eb1481f3fefecb61a124e7346f42f92e1312dfb"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-8.glb",
-          "bytes": 5563968,
-          "sha256": "d01e85af3e1fcf5d67f4345ec45e458b91dab67b75655be8bd1e5b8540d6c383"
+          "bytes": 558284,
+          "sha256": "891a85e734f86280300611e4cf7fa7fcb5872cd9fd963a8a5e3931dee8ecc863"
         },
         {
           "path": "public/assets/palace/roof-tiles-6-9.glb",
-          "bytes": 8632080,
-          "sha256": "ad576df571bcae3e798947e5075af762deb9625f6c977b713ea3d4dbfd499729"
+          "bytes": 833640,
+          "sha256": "56351620f5d137fd93897b1a43d5f862d872ff503f96c3a83e8dc73bcc3992f5"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-1.glb",
-          "bytes": 1903240,
-          "sha256": "a43d6023260f9344bae92ced4b6a8b0d1acb0bc1a100d6e89c5541d7190e86d7"
+          "bytes": 230340,
+          "sha256": "dab567695d3590aecd16234eef5afb4fb827f9c6fb31fde0152b54c1267d8728"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-10.glb",
-          "bytes": 2242364,
-          "sha256": "4aff1201092e5d6e8aeb05247c3f552a33878fccc5b745fa4684ed52a49e9f94"
+          "bytes": 276780,
+          "sha256": "03d602f69e098d545347cbb42d1b4d07f4ac77c49cb9f56e7d484ef8f504fc58"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-2.glb",
-          "bytes": 1774960,
-          "sha256": "d0c0628e60920ada9602deadf43023e4283ba8d9d97fc8c9dbcbca43ec6cdbc2"
+          "bytes": 221032,
+          "sha256": "21d43e9843adf671fc652eda95697f2ef0db03112d22d86a4bdacfef815d002e"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-3.glb",
-          "bytes": 4005716,
-          "sha256": "6050fea203b4f7537fc347c6e86eb4670f81f85d5f8992c73d0b0ce71ec5560d"
+          "bytes": 374192,
+          "sha256": "3bb36360b1d7a6ae50dcd61e074881c55588858bfd02ad49517404457e34d9ed"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-4.glb",
-          "bytes": 951496,
-          "sha256": "bb551609b4f04139005e00052babc85928a0762c3f654c4dbbbbcb0128ea4b1a"
+          "bytes": 108312,
+          "sha256": "529bc25b1b4ef209b0add29f806fd5a1da841eab8afe92c68240f0631bec94f8"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-5.glb",
-          "bytes": 2024924,
-          "sha256": "01b2e38f28729c22dbb814999db9ced8c1200828dc6a934b2965bd2f3f2232f6"
+          "bytes": 240572,
+          "sha256": "93abc7e4ac002ebda1b6a3be64ecd1ddee7802a458d8dfc0a4b44514c7f9349a"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-6.glb",
-          "bytes": 932200,
-          "sha256": "dfc40986b49c09d0203602dca6f9a40e508c40b3dd766ec860d3f4308f27ba23"
+          "bytes": 107404,
+          "sha256": "8d5dd487c75044749504824d8cc7438cf864174b59322f150030de4815c1f5dc"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-7.glb",
-          "bytes": 3559316,
-          "sha256": "c42fa7794f225faf11cd794210843952d62551b6b297942f562d2bb229fc5e82"
+          "bytes": 359956,
+          "sha256": "57c90d1a29a695011fd7c60efeba2745ee37acdd679e47cd6ef54aa8697d0c04"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-8.glb",
-          "bytes": 2076088,
-          "sha256": "a21e23bdeb51ea9ab57ccc2dc36b54f138a13abd7c314dd18b081ef734259d99"
+          "bytes": 250236,
+          "sha256": "89348c9060c7cd050d1db9bc7da1470b8851b460d02e2f3f77ad44835d36bb72"
         },
         {
           "path": "public/assets/palace/roof-tiles-7-9.glb",
-          "bytes": 1983472,
-          "sha256": "cc29a869dbdbe4f006de7c0766c0b9cb32a2ce307d3b3416cbfe5a4009162041"
+          "bytes": 239584,
+          "sha256": "3a8125fbe50d7a2163cecc223e314f5df7b5cab4d15211282c3d2ff99084c776"
         },
         {
           "path": "public/assets/palace/south-high.glb",
-          "bytes": 28285580,
-          "sha256": "b1790e18a8318a05d4b81fdbb7dfb46075681b3e6427cba435b1203e6b50e142"
+          "bytes": 2253392,
+          "sha256": "18e0356704782e5bcc58485981de6289b5fc2049fc3a121d055f56b333c21b4a"
         },
         {
           "path": "public/assets/palace/south-medium.glb",
-          "bytes": 7997380,
-          "sha256": "2eda4e2944e11735b2079ed04cb366323f90b2dd1bfe32c7d4abb79feb593ab2"
+          "bytes": 751400,
+          "sha256": "1a746f63c4352d17c73319ab6cb7fe896e48975994f89d49cd195b4eeb449a46"
         },
         {
           "path": "public/assets/palace/taihe-roof/detail.glb",
@@ -700,13 +665,13 @@
         },
         {
           "path": "public/assets/palace/west-high.glb",
-          "bytes": 14418592,
-          "sha256": "1903c44926f8ec131385b90e7887f192c737cc54ffbfe38ff73cb27139c21515"
+          "bytes": 1140364,
+          "sha256": "a4fa1d871d2383450de409698e416ea25ef3d6ca650204591c5109d68200f707"
         },
         {
           "path": "public/assets/palace/west-medium.glb",
-          "bytes": 3352000,
-          "sha256": "3782ebe17f9ea48b20765c79ec75ae710e0cd5ad315146663df0ffc86007fa0d"
+          "bytes": 325280,
+          "sha256": "9c65ba2dde27a7674baf6fbc881e3eebbee7af7abd024554955b11428ac0d00d"
         },
         {
           "path": "public/assets/qianmen-detail/qianmen-arrow-detail.glb",
@@ -727,16 +692,6 @@
           "path": "public/assets/qianmen-detail/qianmen-preview.glb",
           "bytes": 4285960,
           "sha256": "0c94db279eb9573f09f35f8ed915cd8643ded71db8fab5372e8de0afa10fe30e"
-        },
-        {
-          "path": "public/assets/route-landmarks/beihai/detail.glb",
-          "bytes": 1750640,
-          "sha256": "1b1db98c54d56e0054f9a67229f2468bb859cf91242d0e9eefc6ea03fa1ce89d"
-        },
-        {
-          "path": "public/assets/route-landmarks/beihai/preview.glb",
-          "bytes": 123484,
-          "sha256": "d56a077510334c1a73e01ae98ba00ed5ff217f824fe9aa6910a084650a533a84"
         },
         {
           "path": "public/assets/route-landmarks/bell/detail.glb",
@@ -827,16 +782,6 @@
           "path": "public/assets/route-landmarks/national/preview.glb",
           "bytes": 145520,
           "sha256": "4375ecb8135fc87c4af1a909704f28d6ccd5c563e8d604e94343bafe79f42a52"
-        },
-        {
-          "path": "public/assets/route-landmarks/shichahai/detail.glb",
-          "bytes": 1125612,
-          "sha256": "86513e051beed0e6aade0af048daa3f59d710b4c40ec232c3e0301ce9de337b5"
-        },
-        {
-          "path": "public/assets/route-landmarks/shichahai/preview.glb",
-          "bytes": 119744,
-          "sha256": "bc71aea8da01b5daf7b92934906d319739de7c398d566c4b940f0f0e3223fea6"
         },
         {
           "path": "public/assets/route-landmarks/wangfujing/detail.glb",
@@ -955,33 +900,33 @@
         },
         {
           "path": "public/assets/urban/city-shell.glb",
-          "bytes": 33309532,
-          "sha256": "54b74c69b635188a52e1c52d6f891d765c36c3b2394872d9a049ca235bea335f"
+          "bytes": 11108784,
+          "sha256": "bc926c10299938dcd99443fb8c4b7e9c14ba12bf8d4cc87294da5c067ff0c914"
         },
         {
           "path": "public/assets/urban/detail--1_-1.glb",
-          "bytes": 2020108,
-          "sha256": "b1159ea414c2f978db4261e7ffc93f367e7c9634d6faec3dd31a4b9b9233e8ff"
+          "bytes": 98404,
+          "sha256": "6f6e1a3782f9bed2f0d41f0d20214ae8df460559963af28a115ecd3f6ed5da38"
         },
         {
           "path": "public/assets/urban/detail--1_-2.glb",
-          "bytes": 2147540,
-          "sha256": "e2a8ae0329473f69fc748056f3b517ae0ff8c4f987b01a9c5b85f7ae8702a6df"
+          "bytes": 104736,
+          "sha256": "1376ea46fe18a21bc2a8815d9968f5038d609970461dface7fe6a8858cd15c2e"
         },
         {
           "path": "public/assets/urban/detail--1_-3.glb",
-          "bytes": 2033068,
-          "sha256": "c197cdf4b6e3a767abc5b8c03bb282d18562586c98a866aa9afa6bb6c15115c9"
+          "bytes": 97052,
+          "sha256": "840518fe294dd3651dd59681cd98517ceae3da9ddc7c5eccad6a13eda58a85a6"
         },
         {
           "path": "public/assets/urban/detail--1_-4.glb",
-          "bytes": 13183812,
-          "sha256": "cc5673cf835c890423479626f66a2e216d5072a514daa45e35f3efad4816b5ee"
+          "bytes": 960956,
+          "sha256": "efd30bb681e3bbdf07e2474e29dd3cb18433ec944fc657bacbddd25e85a4faad"
         },
         {
           "path": "public/assets/urban/detail--1_-5.glb",
-          "bytes": 1036076,
-          "sha256": "d93d11722d454032a45b88f270d68ba0ded1a60bfe80956414152feda7af8e44"
+          "bytes": 55320,
+          "sha256": "aff20c6ceb8d9a0a6b3a5477b409198df451b497727a879a37283ee1c937059f"
         },
         {
           "path": "public/assets/urban/detail--1_-6.glb",
@@ -990,58 +935,58 @@
         },
         {
           "path": "public/assets/urban/detail--1_0.glb",
-          "bytes": 1444320,
-          "sha256": "3bc243f291af50abc1895d25d4c740066e30e0db49b50fb764e2aff2a3b0f2bc"
+          "bytes": 75988,
+          "sha256": "89d2944037f3cd543bfda18de1ef3384f29f1d4dd38fdb36172321b4f7257604"
         },
         {
           "path": "public/assets/urban/detail--1_1.glb",
-          "bytes": 969332,
-          "sha256": "80e5472be9c635fcdaf1f3ebdfab9b4508afb7e08f47e4237d937f8b954676f9"
+          "bytes": 51456,
+          "sha256": "424b36f4f08b0e3dc85973960944c825d0f2b421df28d74a9861fdc735a11f5b"
         },
         {
           "path": "public/assets/urban/detail--1_2.glb",
-          "bytes": 607748,
-          "sha256": "590dd2ec7a0bea260c609d0acc61bf82798127148d53d36dd1f7a87f86b19008"
+          "bytes": 34176,
+          "sha256": "3c554938caabec723734a81630ef7d020eb05c3725608a71ebebda89f863d875"
         },
         {
           "path": "public/assets/urban/detail--1_3.glb",
-          "bytes": 613576,
-          "sha256": "d114e9b0535cd8a4401e5d346b36512d1387922fcf18ce42cadf0fb3fecef2a2"
+          "bytes": 34272,
+          "sha256": "deebcb1ee565dd78ad3c2aa177e67db25ac7f913682bc446af63b638bb9cde9a"
         },
         {
           "path": "public/assets/urban/detail--1_4.glb",
-          "bytes": 2583864,
-          "sha256": "c420acc6eac89bfbb781b116c51b964b345c7f1e04f26e6eb69c59264056e661"
+          "bytes": 122032,
+          "sha256": "ec32dddd86fc127f0257846d09f8441e8bf7083757c03b80a8ca3bc2e3fe9c76"
         },
         {
           "path": "public/assets/urban/detail--1_5.glb",
-          "bytes": 1430064,
-          "sha256": "762e08bec625fc83a4eb3b20f189871684f05d96742e905f2ed5f64f8f700769"
+          "bytes": 73732,
+          "sha256": "b06540f4e1a319af076575b976810d16ef92188005f8c3c5658a6fea2fa0abb7"
         },
         {
           "path": "public/assets/urban/detail--2_-1.glb",
-          "bytes": 3160592,
-          "sha256": "f0b0458c36c14637e003dfe5817a08be6c8ca6754295ad20797ef25b88f00289"
+          "bytes": 151032,
+          "sha256": "cdbe6347de7235bb9576c9814cfa8679f13c189097c73894e5e44048bcfb3d06"
         },
         {
           "path": "public/assets/urban/detail--2_-2.glb",
-          "bytes": 2012904,
-          "sha256": "5b1d4d2f600c45e42397c69fe69401a6bfbc0e576e56c0f1ae73b2fa0cf924c0"
+          "bytes": 98832,
+          "sha256": "0d28c8bb24720d82fae9332762683792152f2bc5d6a6a2645111b80fb672af23"
         },
         {
           "path": "public/assets/urban/detail--2_-3.glb",
-          "bytes": 3318988,
-          "sha256": "f31147be11d5577a4f6ffe0d84f6cb2ea13ea688fab4d9896d450dd72bb0af3e"
+          "bytes": 161180,
+          "sha256": "f2b7850da43bebc3a4457169be0a05c741a243d6002b9ff9d03276bab41c9cbc"
         },
         {
           "path": "public/assets/urban/detail--2_-4.glb",
-          "bytes": 588952,
-          "sha256": "4e768bafc138836cfdc8d0759d7521e6a81b29516f21b6ec043a0728b46137d8"
+          "bytes": 32804,
+          "sha256": "5e7e319885517fc55eaff9718a7168cbe14d4c2545a3b1b1326ecad05c8e50bf"
         },
         {
           "path": "public/assets/urban/detail--2_-5.glb",
-          "bytes": 1513004,
-          "sha256": "4a9760455e802bdaa2be16dc261bb95b762e685fbfed0ccd475438f0c8749679"
+          "bytes": 80368,
+          "sha256": "bfc7e5448e1c80bc2fdc364c6560115089ec4090b306565d8b9b5140c93ed99c"
         },
         {
           "path": "public/assets/urban/detail--2_-6.glb",
@@ -1050,8 +995,8 @@
         },
         {
           "path": "public/assets/urban/detail--2_0.glb",
-          "bytes": 1015340,
-          "sha256": "9b4eaad4ccc95301613c960a1c6fb6c7af92081500fd653b8e83b74be35d8afd"
+          "bytes": 55268,
+          "sha256": "3bc398800894d43df894f3c1480444bb879b48beaa7f323f9016853fee6b6289"
         },
         {
           "path": "public/assets/urban/detail--2_1.glb",
@@ -1065,103 +1010,103 @@
         },
         {
           "path": "public/assets/urban/detail--2_3.glb",
-          "bytes": 852688,
-          "sha256": "91b824eef9dba0a5a69b73732991b0639549db24e7246b865e86298c0d92ff58"
+          "bytes": 45000,
+          "sha256": "b2b7ac0121e84365f6d20f150172896c8d6ea97aeb701893ba09af3ee339780d"
         },
         {
           "path": "public/assets/urban/detail--2_4.glb",
-          "bytes": 1303052,
-          "sha256": "73c3b1ddb201b3184bc76aa6ca48f74fc6ab22b2f78bde6356a897e9a35142aa"
+          "bytes": 68532,
+          "sha256": "9cb3edc15518e4fc4dd454c66f5278b37fe258509a1ebce045507a45aba50ecc"
         },
         {
           "path": "public/assets/urban/detail--2_5.glb",
-          "bytes": 1176044,
-          "sha256": "7255e0fce0eb9872507fef11624b30f7db6f0f37b34565f428cfff3d1b4ddcb6"
+          "bytes": 63452,
+          "sha256": "297e5721f710845fc28cbd3c86d0a3e303cf66476d068f06ef8a0f925c373524"
         },
         {
           "path": "public/assets/urban/detail--3_-1.glb",
-          "bytes": 833252,
-          "sha256": "5163ba3f16662ff6e8d24b36c8215a9bcc8a9705ef71aeb69320fb0f001ac081"
+          "bytes": 48240,
+          "sha256": "479564ccab5e5db714dcd2085afeafbd8cb775ea3d5a610f7fcddeb86f4f4b3a"
         },
         {
           "path": "public/assets/urban/detail--3_-2.glb",
-          "bytes": 1714536,
-          "sha256": "47c5658b138173f2c90a814f8ffe8293a4bfb881f381629125a8d8bda88a43f9"
+          "bytes": 89036,
+          "sha256": "5338ff8ca3430fabc645e74bde60a1db0436b083614d1a30697343c2863d2bcf"
         },
         {
           "path": "public/assets/urban/detail--3_-3.glb",
-          "bytes": 3630748,
-          "sha256": "e8a3b6bbd832ea783d94660c0671c28a595a4743ae5e12e14af279d7302e4598"
+          "bytes": 178484,
+          "sha256": "857c8b20c96233baa368f6652fe75379454d6d25a1f62249021d8a2f9353e0fc"
         },
         {
           "path": "public/assets/urban/detail--3_-4.glb",
-          "bytes": 2159784,
-          "sha256": "0047aa1cb202a1aeb627f884c23dfe08f031ebb1fefe4a3d8c6720ab28741f58"
+          "bytes": 106040,
+          "sha256": "0507ee8041b90b0a9556a8c36e247ffd48fdd11b2f014d8fcaa6b9f6fa5d7c64"
         },
         {
           "path": "public/assets/urban/detail--3_-5.glb",
-          "bytes": 1488384,
-          "sha256": "5054037b5675c2d390ae1fb27c4263909d948577a6c60cec1c92c6e3a2cb787e"
+          "bytes": 81028,
+          "sha256": "75cad45cab9d405aa28290d958adb9b21332d1679b047fc00e5d2654a289dfd5"
         },
         {
           "path": "public/assets/urban/detail--3_-6.glb",
-          "bytes": 1444316,
-          "sha256": "20fdcbf54b77f61840403bab912111669fbe9f4088519cd9ac881e710299d06f"
+          "bytes": 75804,
+          "sha256": "8600cd4ce25da66d80265b73ddb186fc0a7721702dc6e056990ea5c575d51d05"
         },
         {
           "path": "public/assets/urban/detail--3_0.glb",
-          "bytes": 944712,
-          "sha256": "e42b3835cee6aee5bea5e4bb79e5a512680abda4758ce13235105c2e703972d4"
+          "bytes": 51888,
+          "sha256": "723f23ec695bad557a38811e8319c48c729baf48f1222ac747c4542bba3c325d"
         },
         {
           "path": "public/assets/urban/detail--3_1.glb",
-          "bytes": 629780,
-          "sha256": "d9276f36cf313a0d2b7908a10af9d382bbeb1d01102a8dfc39c2612c8c92211a"
+          "bytes": 36432,
+          "sha256": "f007953411cd6cfc2d3cadfa20418eb777e3a6151b89c98cf2fa12eb261cad39"
         },
         {
           "path": "public/assets/urban/detail--3_2.glb",
-          "bytes": 815104,
-          "sha256": "f2cf3f00a20427897f561820e175d38d33cb47e94e82759691b3291c461a0eba"
+          "bytes": 45408,
+          "sha256": "d8b7ef24e9400189f3e16ad11f28510124dc4af3a5abae8d2770acc40ba32101"
         },
         {
           "path": "public/assets/urban/detail--3_3.glb",
-          "bytes": 1240848,
-          "sha256": "bee685375dcd52e5736070f6315e6edb913da4ac551283e6e2ce7ed58634243c"
+          "bytes": 64932,
+          "sha256": "ff3edadc886eb33dda1539d09067b7a291c8bc7a7b6e5e010481b4b39e1c590b"
         },
         {
           "path": "public/assets/urban/detail--3_4.glb",
-          "bytes": 1300464,
-          "sha256": "3ea4ab641ad11646e038ae5495399a4cadc9787a60efefa69fc5eb6f4d8ef367"
+          "bytes": 69180,
+          "sha256": "453bacff7f6443cc8827d749b7f262fcdb5fcb8a816fd99e8f1d2fa96e9ee031"
         },
         {
           "path": "public/assets/urban/detail--3_5.glb",
-          "bytes": 1271948,
-          "sha256": "d0a447a3df4e41e023d07069688c014025ee0297693150c3372632b763191525"
+          "bytes": 69040,
+          "sha256": "c66b69d2c2a8a5f394a93a043123251814500eefe4a0c8f874feb05c685d364b"
         },
         {
           "path": "public/assets/urban/detail--4_-1.glb",
-          "bytes": 846212,
-          "sha256": "8b6e5731f9f7c88e74fc7b2f9f52a3e40fb3cce6a7e976ddb1795a172f8375e1"
+          "bytes": 49136,
+          "sha256": "f83cced0a90a1077b36296c7894c65425291484547d19641aca851b153530d12"
         },
         {
           "path": "public/assets/urban/detail--4_-2.glb",
-          "bytes": 2802744,
-          "sha256": "0846dda74fd6330e9f1fe03e18292dd66c067335d6bddcfe4d5b5fbf4b94214c"
+          "bytes": 130000,
+          "sha256": "e2e28e8376d8e391f1e94dc60dafa6ff69bd0534b371d080fafdd1bccb7b7f56"
         },
         {
           "path": "public/assets/urban/detail--4_-3.glb",
-          "bytes": 1422284,
-          "sha256": "28cc227ad2c8732a7121f822e0064f4326697e262a3264fa06273aaf0aacf833"
+          "bytes": 76832,
+          "sha256": "c636485dfdb1f8487421faaa0828cb37deb68f33f6e6a9ef97e18b472b921805"
         },
         {
           "path": "public/assets/urban/detail--4_-4.glb",
-          "bytes": 1715180,
-          "sha256": "1283351ea8b2f8b8b4dbb9b93530d335d38b3e63dbd9f956c2ddfb5672783ee8"
+          "bytes": 89680,
+          "sha256": "bd756056715b1918a73fd73d8847c9131461dc71e8b0780496876f2c0af616b4"
         },
         {
           "path": "public/assets/urban/detail--4_-5.glb",
-          "bytes": 1310828,
-          "sha256": "1ae6a524c3d937b3c8de232df4aed4e233da995f5286c81771a1b74e21401479"
+          "bytes": 71028,
+          "sha256": "18c16d8808dd5aa782d7a5a31dd93a0a2af30c0e893039ee64c7b96d3cfd8687"
         },
         {
           "path": "public/assets/urban/detail--4_-6.glb",
@@ -1170,13 +1115,13 @@
         },
         {
           "path": "public/assets/urban/detail--4_0.glb",
-          "bytes": 2839468,
-          "sha256": "5f83f97326e27b9a5650e68239950ad47a47e78729a723fd1096a5362f5801dc"
+          "bytes": 134140,
+          "sha256": "47044b75ef6209bce362e82485c2788ce866069ef4954b1c32ffed05a237a9ec"
         },
         {
           "path": "public/assets/urban/detail--4_1.glb",
-          "bytes": 2562988,
-          "sha256": "bfba2c0c7dbf8b0dce4d97be90a11cdbabfc03371d784a5b6bd987f68c8e565e"
+          "bytes": 121848,
+          "sha256": "d1783deef4b028bc2885a7e676c90c49910fd6dd4fc0783fa8b3606c37009fda"
         },
         {
           "path": "public/assets/urban/detail--4_2.glb",
@@ -1190,8 +1135,8 @@
         },
         {
           "path": "public/assets/urban/detail--4_4.glb",
-          "bytes": 848804,
-          "sha256": "65d319fcad1d6259c3a9bb091c524f2d23c2dba1dfb2fd9c9da381b380b23951"
+          "bytes": 44636,
+          "sha256": "ac6c51aea805104402abc3e63189f53e4daeaa44f4e8d01d6697494b8b79c5f1"
         },
         {
           "path": "public/assets/urban/detail--4_5.glb",
@@ -1200,203 +1145,203 @@
         },
         {
           "path": "public/assets/urban/detail--5_-1.glb",
-          "bytes": 1984100,
-          "sha256": "085b86d22f483c8b26da3d9e6922f2ac71349dad71dcf99084fedff2ce54eee5"
+          "bytes": 93900,
+          "sha256": "bd8a7d0474e88d5a77ae57284f35434f28226ef808b49c9132da4829a496e048"
         },
         {
           "path": "public/assets/urban/detail--5_-2.glb",
-          "bytes": 1430708,
-          "sha256": "e55b145d8a7e39aea102c14ba5a6163d1852f062d269198c519c33d2673f9482"
+          "bytes": 74940,
+          "sha256": "098a4466b78566629add51c0db60a26888b52002289d7435a27722c31a03ca34"
         },
         {
           "path": "public/assets/urban/detail--5_-3.glb",
-          "bytes": 1523376,
-          "sha256": "6af8a037d951e21bb06708815761436fb15cbdd47c0c1bf503d1435621ad8390"
+          "bytes": 82388,
+          "sha256": "d410fe868111b0e2fc0e1e0fef3fb887ae2d1ad710067cbb8a42572349d3af17"
         },
         {
           "path": "public/assets/urban/detail--5_-4.glb",
-          "bytes": 2878348,
-          "sha256": "fd2ff655dd274da31a3d1090143e6c066a80d9aff837d788cb76c73e9b132a65"
+          "bytes": 133488,
+          "sha256": "3bddfbd039afb5d78a8f4ca4e7f7af1fed85b720f4ca37356fe8955990f31dc8"
         },
         {
           "path": "public/assets/urban/detail--5_-5.glb",
-          "bytes": 3352828,
-          "sha256": "cc58d704661476059e86080977c55a2648bf04765eb0c12159f3a51589cec177"
+          "bytes": 155156,
+          "sha256": "e34908ba65bb66f7feae0d6daf77fb6e47e7607c6af4cb77b26c8fcf40e40d92"
         },
         {
           "path": "public/assets/urban/detail--5_-6.glb",
-          "bytes": 1249916,
-          "sha256": "3dd439c13afaec32c7335bfdc4a873d17376fc259a72d23230d485f77251e46f"
+          "bytes": 66788,
+          "sha256": "bf06212568a853975f16bdb4e41888dbe5f779d8e14481c91bd61d5b96567473"
         },
         {
           "path": "public/assets/urban/detail--5_0.glb",
-          "bytes": 3320432,
-          "sha256": "bf8e19620e62fb37f3651bdb58417bfa2bc6cedcc13d18c22ac313b3fb92a336"
+          "bytes": 149348,
+          "sha256": "2361e7d2d202a3229ec76764933a6ef4ec92df0c12161545af5f8684cb3f285c"
         },
         {
           "path": "public/assets/urban/detail--5_1.glb",
-          "bytes": 1555772,
-          "sha256": "0de75b5bb46c12d5755faafcf4384cceef0e221e6b4fe9ee3a4c3b51b04deeaf"
+          "bytes": 79748,
+          "sha256": "5ebb1b479beb6fe3eedd2c7ecddf61cee2bc59da0100c448212c69fd7a67d1d3"
         },
         {
           "path": "public/assets/urban/detail--5_2.glb",
-          "bytes": 1268708,
-          "sha256": "ecde42c928cda14fb17effe579c32968c8a29223c36d23a293ecdb2b8f0ed7c6"
+          "bytes": 67308,
+          "sha256": "d1fdc672c1262c2b5743c59d2ee58c8d681d68dee2c989e3bd3fd8fbf83bb675"
         },
         {
           "path": "public/assets/urban/detail--5_3.glb",
-          "bytes": 2326100,
-          "sha256": "cd2d2f12afb33983092604d948c0b1a4e0ef0d1e3deec06d89a657aec4b2e94b"
+          "bytes": 117744,
+          "sha256": "8203de2bea670f3d376c8eb30f74c3c43e3d2a05888c6b7c742eeb4b9d06968f"
         },
         {
           "path": "public/assets/urban/detail--5_4.glb",
-          "bytes": 1619276,
-          "sha256": "38ce770b99a21fcbe3a171d0a6668869e7a7869406daac50e4acc180f42b5385"
+          "bytes": 87492,
+          "sha256": "b6d5f7dbded28d99941a0e0f65d1a3cf3b5f133f49e96d331b6a72b9a50e1a59"
         },
         {
           "path": "public/assets/urban/detail--5_5.glb",
-          "bytes": 1437836,
-          "sha256": "a3fad315bace579573e93506f0af9bac77ab2f9d5851b35360ebbf3d96d8dc32"
+          "bytes": 78356,
+          "sha256": "fcda30c8adb3fa921d3c7d4976c86ed6a845f09d4c6e576016eb10295814ddf5"
         },
         {
           "path": "public/assets/urban/detail--6_-1.glb",
-          "bytes": 2862508,
-          "sha256": "a110ae59a2374d23d952f7e23396b59474bb72913372fa6bfefb09acd5d11b01"
+          "bytes": 134284,
+          "sha256": "b756b528dbbed481915763ee1c8eb6a517a4d0602d1d4a7f25db418e9455ffd4"
         },
         {
           "path": "public/assets/urban/detail--6_-2.glb",
-          "bytes": 2809944,
-          "sha256": "4004f135b79ba66412d036212ac085ab33a1c10cca888122fa3e1fba5701eebc"
+          "bytes": 133668,
+          "sha256": "6320af268a62b66a74554c33fca4c7464342917ab5804c967c8ea833f7eef28d"
         },
         {
           "path": "public/assets/urban/detail--6_-3.glb",
-          "bytes": 2352744,
-          "sha256": "61f54f19d2291842ac8af3c33051e2af850c5fc1485fcf5fd116693ffabdf66c"
+          "bytes": 108892,
+          "sha256": "d449e21dad0efa4d318116e0de989b3d3b9c646dffbd5c69bd5e97c0ed4d6c84"
         },
         {
           "path": "public/assets/urban/detail--6_-4.glb",
-          "bytes": 3323308,
-          "sha256": "34dfd5e1b2e1c027a1617b28987f4ec7f10685e0b18550db07f5ab9d00916bdb"
+          "bytes": 153044,
+          "sha256": "f5cb3c3dbe66c0d657f405f1ffa7ccfcc96482bf623bdd5aff69b15a711d4899"
         },
         {
           "path": "public/assets/urban/detail--6_-5.glb",
-          "bytes": 2123064,
-          "sha256": "7a935224098d48a07e0596832c09281d0233e1851506ca6fe9c47c32ff876fa3"
+          "bytes": 102308,
+          "sha256": "4ae2adeebb13a13750ec1b9db60f5535a14d7d929065e08594ce01fcfd95a0c3"
         },
         {
           "path": "public/assets/urban/detail--6_-6.glb",
-          "bytes": 668008,
-          "sha256": "dc44caf370a5eb352346a55fea469c93fdf770940a506b564c54bc1707bf95b4"
+          "bytes": 37076,
+          "sha256": "d61542f48cad90a38e4fc441a17fa741e50cd7315d088de6148af092d30a6d42"
         },
         {
           "path": "public/assets/urban/detail--6_0.glb",
-          "bytes": 2339064,
-          "sha256": "9be195b5d39786510320432e9d27eb913cfbdaed9cb8fd0f36d63731bd904761"
+          "bytes": 112044,
+          "sha256": "85595873fc23340e6534a6a12a49f80b2035b02f974a7c7d40fcbfef96a587ae"
         },
         {
           "path": "public/assets/urban/detail--6_1.glb",
-          "bytes": 1010156,
-          "sha256": "d9b11a4dbef4b6b092892ceade5ca8aabd1ecd4e72d58d4d64d68f14af648f61"
+          "bytes": 53384,
+          "sha256": "4e0c840788579b1bc4818fdc8cba772f4b5e2e18054248499d0e27bcdcc8a454"
         },
         {
           "path": "public/assets/urban/detail--6_2.glb",
-          "bytes": 2822904,
-          "sha256": "6b9cbe95c9c76a5aa07e5fe6fd402f6a131529a0f211ef1ccc55b2922318d58a"
+          "bytes": 138188,
+          "sha256": "78b7977e1577e7204c56108ff3ed008aeb41a04e602a801a683c38d104b99cb9"
         },
         {
           "path": "public/assets/urban/detail--6_3.glb",
-          "bytes": 1311476,
-          "sha256": "c102e2557cb547760b7bb9f33a064b084f013e2ed5e9c99bf5283f2c6e67ca37"
+          "bytes": 74268,
+          "sha256": "fe19a28305f2295ac4e03d0749a05143384cbf416001bf92a4547a82efd0f140"
         },
         {
           "path": "public/assets/urban/detail--6_4.glb",
-          "bytes": 1985540,
-          "sha256": "0790578cfd6c4f474f1124707a8b6c6109cc006e9f842520f1d9b4432ae4bd11"
+          "bytes": 93388,
+          "sha256": "cbb329081e0c062746e88c627c262305877134c98c64819453fddc068fcbee86"
         },
         {
           "path": "public/assets/urban/detail--6_5.glb",
-          "bytes": 1185116,
-          "sha256": "da24d40808f0713d16deaab2bb71c34b8991fee69e52a4e7db563d69aa2e8a05"
+          "bytes": 63284,
+          "sha256": "bb0c45d9eeb511a13b3a3b9e70e9179888fbc5c47a7440b9db4532088963760c"
         },
         {
           "path": "public/assets/urban/detail-0_-1.glb",
-          "bytes": 1306296,
-          "sha256": "9fb5cf4e61ca00d4dd8f96ff32c8b877ff27772a8110353a9c4d956f1c56f112"
+          "bytes": 71052,
+          "sha256": "a94f42d5934403e2e5c34b29187eff94a5b96a5b12091f417e514ee856638e10"
         },
         {
           "path": "public/assets/urban/detail-0_-2.glb",
-          "bytes": 1150772,
-          "sha256": "41962f10e0146c49d2347f8bc971691d87a13046cf8f8d1785c1a37417ded7bb"
+          "bytes": 63808,
+          "sha256": "d7da4b4e6ecc7f53a340e24309287a19698dae5e64ee6806e43ba47ab11502b5"
         },
         {
           "path": "public/assets/urban/detail-0_-3.glb",
-          "bytes": 947300,
-          "sha256": "a3cccd22c465b5761a267463f6a0e5fd3c6503ce726d6669c3749aa8eb35aea8"
+          "bytes": 53748,
+          "sha256": "7835b78a7906680d0738ce0fb5b7e9cae1e058f802e6a94a16305d255c8c2b83"
         },
         {
           "path": "public/assets/urban/detail-0_-4.glb",
-          "bytes": 1442372,
-          "sha256": "fad5e2b88389c85ccc427e8f1cf73d8f06285b24e920434690e70ec117994b4b"
+          "bytes": 82236,
+          "sha256": "c400134571c141891e37b79f53f8e2a7c3a45f5fd4f6ac6cf9810a647b4fa67b"
         },
         {
           "path": "public/assets/urban/detail-0_-5.glb",
-          "bytes": 1029592,
-          "sha256": "a017a4cc61726a7ec26adf909d0238f3f1078a7d891a193705d4dbbb6042d7ff"
+          "bytes": 54700,
+          "sha256": "25fd84b9afb1b7cd317fc557a5fe954eee630ada5b2e49d289706790659c1e59"
         },
         {
           "path": "public/assets/urban/detail-0_-6.glb",
-          "bytes": 1612796,
-          "sha256": "af9a886f71b77c834ff33402793c999d09dba2c1528af07133cdd11d6c9fb351"
+          "bytes": 86528,
+          "sha256": "02bb7c3a23f94be2bf3df2b51877bb4478b915f43ad0f5694bd8e10e9b7ae540"
         },
         {
           "path": "public/assets/urban/detail-0_0.glb",
-          "bytes": 1018580,
-          "sha256": "eb7f65177cc4bec05797958dedfe9d736987db710afb318f624ccfc19dc176e0"
+          "bytes": 55212,
+          "sha256": "9ca6f0d3ad8d34a70b9cc44e13471719fd1b55660d810a16e5a3a888c75149ea"
         },
         {
           "path": "public/assets/urban/detail-0_1.glb",
-          "bytes": 1056164,
-          "sha256": "c2f8da46743b8aacdf223cb7358055e9081939072786089a973a37c80e2ed0be"
+          "bytes": 56564,
+          "sha256": "8fd1a5980b1e4c0078303426304883e0f0b2349432d721321ada86aeae4ea8e6"
         },
         {
           "path": "public/assets/urban/detail-0_2.glb",
-          "bytes": 586360,
-          "sha256": "fba9fc42f5a90c5c53ea7e20901188abfb8389e545a79941040d2420d7ff5a3d"
+          "bytes": 32712,
+          "sha256": "5aafdd5428a43a0328e77f2e56eecd41e6d6e1fef3d7557351e5656fb86ccb3f"
         },
         {
           "path": "public/assets/urban/detail-0_3.glb",
-          "bytes": 546184,
-          "sha256": "02fc423a91ed06d64f6275268ae5ac46f349c816330f41088ed52fea0c3b56fe"
+          "bytes": 30444,
+          "sha256": "aab56534114e39ef3e0a28e18c7fc0208f1d9f4d7fb8eca4fc9b1c1d9b434911"
         },
         {
           "path": "public/assets/urban/detail-0_4.glb",
-          "bytes": 1327676,
-          "sha256": "8690ea0c70459047deae0ab9dae05773d26f140dd06324525acb55ac284e586f"
+          "bytes": 65524,
+          "sha256": "7dcb1d0696ca3ced99440fcc3438ed70acf018cef0d5201858623f3b5f0553ea"
         },
         {
           "path": "public/assets/urban/detail-0_5.glb",
-          "bytes": 733456,
-          "sha256": "b42d45c0055ef51c67d65c0f8970ef6365d267925c61955c7c853a7af2ac2cea"
+          "bytes": 37716,
+          "sha256": "c44151105f2231f542965ff93e43078dbde4a274e21ce275f9730095e0db5cb5"
         },
         {
           "path": "public/assets/urban/detail-1_-1.glb",
-          "bytes": 1286204,
-          "sha256": "6253f9da9f1b85dc91945122ea5062ba5c65a99d3ab5419c751b7c188b342832"
+          "bytes": 67056,
+          "sha256": "bdd99d26fef5f0c444d8b53cfa3a5f2619dbf500f39535422e37bd499fa977c2"
         },
         {
           "path": "public/assets/urban/detail-1_-2.glb",
-          "bytes": 1461160,
-          "sha256": "b23d76be34ea9706edd361098f002c3bfb0493f69bc2fbc9cf8b99ecea54004c"
+          "bytes": 77224,
+          "sha256": "7fd79d9f81ebafc019fc2a4f310a595e111724af79b4edc847acc3db68e6da24"
         },
         {
           "path": "public/assets/urban/detail-1_-3.glb",
-          "bytes": 1053568,
-          "sha256": "26c00fb69a09d87060a78d1d7da87d8fd568ac63989c9fc517db8d4a430c6e18"
+          "bytes": 58440,
+          "sha256": "cdb2756df744d1431c5d14a0004682180c6300580e9a17445975c312ea73b09b"
         },
         {
           "path": "public/assets/urban/detail-1_-4.glb",
-          "bytes": 2040260,
-          "sha256": "357cd0e7ffd16dd67f688c26d07d3d0db5b8323cb1cdf84567f1942b7692aab3"
+          "bytes": 98592,
+          "sha256": "0ce3fc417496b985a1a4dac31c3c596b4b9b30b010ce0bcee48d42ea2bab69d4"
         },
         {
           "path": "public/assets/urban/detail-1_-5.glb",
@@ -1405,63 +1350,63 @@
         },
         {
           "path": "public/assets/urban/detail-1_-6.glb",
-          "bytes": 732160,
-          "sha256": "4b92fa82966648fab837ed019c284235087c146f66b08508e703fca89db58755"
+          "bytes": 41228,
+          "sha256": "5262378df004613859912d63624c7a0ae828f2f9e890652d4314f0a0a257a086"
         },
         {
           "path": "public/assets/urban/detail-1_0.glb",
-          "bytes": 2034496,
-          "sha256": "1f2f8a23879237ded219d30c9b32a747f1ca89d668451aa649f57e0ad54eb34e"
+          "bytes": 99648,
+          "sha256": "010c2c93139f155000c55f3a4fbd5ad5668e5c9a62ca8e3aae3500ea637dae7e"
         },
         {
           "path": "public/assets/urban/detail-1_1.glb",
-          "bytes": 1702216,
-          "sha256": "e72e8b71c9b45f72a23da55e2cfab40a777316d1a7b13028cdd3ccab6e3a4472"
+          "bytes": 87144,
+          "sha256": "6517f15264f77aca33258112ed44c01dce403c8d81327aeb85faad874aded8d9"
         },
         {
           "path": "public/assets/urban/detail-1_2.glb",
-          "bytes": 2205140,
-          "sha256": "87ef05ddc3c0d250a5e53130703b83e3b038bf49b89116aa4a8b1c418fc5ca2f"
+          "bytes": 103460,
+          "sha256": "166c3456cb8bc35021a550d0829a73cee5f76340e5ebc8bf153e11efcc9af5fe"
         },
         {
           "path": "public/assets/urban/detail-1_3.glb",
-          "bytes": 1087912,
-          "sha256": "17c0a066e778b6ac574b1322bb13a8895cce1922e670f25170e647121a2002cc"
+          "bytes": 61568,
+          "sha256": "e4e45f8c6ae884b75e9c6dab23352d75af7c92fad6f0e0c44553b01c8cea57bc"
         },
         {
           "path": "public/assets/urban/detail-1_4.glb",
-          "bytes": 1189000,
-          "sha256": "ac73f2e8d2eb8ff0debbf3f1b8b3fa400bdd1ca9b32b8cc6f70dade96e68e3a3"
+          "bytes": 63704,
+          "sha256": "0a817e4dde9e5a4074604ae65568e1fa1488865fe54d28605763a4b29b2bcb89"
         },
         {
           "path": "public/assets/urban/detail-1_5.glb",
-          "bytes": 634308,
-          "sha256": "98f9fa03726775a7fce1d580e13856d06668797ae81bd9dea6b2cf86c097ca39"
+          "bytes": 35592,
+          "sha256": "363414189e3e3d966988aee5e41fe0fd0ed2407e1b99a533ae18ba3fe507d627"
         },
         {
           "path": "public/assets/urban/detail-2_-1.glb",
-          "bytes": 2967624,
-          "sha256": "cb7045b95bac8ea585dc32094727a3ea2448995c659a5955ddee8066c55182d0"
+          "bytes": 135356,
+          "sha256": "9e6b069319f1e3061d927b9c08b65b452423df4089867418bc3de31bf25cea92"
         },
         {
           "path": "public/assets/urban/detail-2_-2.glb",
-          "bytes": 2403860,
-          "sha256": "df75fe0dac9062e48e5641de84e350f88b4352f47b91d3378caf24d26aff0a68"
+          "bytes": 112780,
+          "sha256": "0dd2f457252cad16d35fdff43513ffc9c0372ee20dae180a22cfad86c514da61"
         },
         {
           "path": "public/assets/urban/detail-2_-3.glb",
-          "bytes": 1166324,
-          "sha256": "2d92a243682457a6733cf56a81f8bb66c100a528c5a0a7d38d0b2626d991a4b9"
+          "bytes": 60360,
+          "sha256": "de50b39e51638d113f1346c35b5f55730a99d1ab6d1fecd98ddf16339370062a"
         },
         {
           "path": "public/assets/urban/detail-2_-4.glb",
-          "bytes": 2455700,
-          "sha256": "f6615ae9defbb94a3e4a0ec825d5d5a54cb8510601d64e332efd93325aebe047"
+          "bytes": 109292,
+          "sha256": "5db4839556ba7db59a764a73da9e28909f768069a036527fc7f88fb3470d8f5a"
         },
         {
           "path": "public/assets/urban/detail-2_-5.glb",
-          "bytes": 2028020,
-          "sha256": "4278018a922489e5bcbaa1732bbbf3b18fb63b30ecf98e34e9b56c30615812d8"
+          "bytes": 89996,
+          "sha256": "f0d54b09940ebd362e8f2b5efa5de5c9f72199d918b39057da624e900bbcef9c"
         },
         {
           "path": "public/assets/urban/detail-2_-6.glb",
@@ -1470,28 +1415,28 @@
         },
         {
           "path": "public/assets/urban/detail-2_0.glb",
-          "bytes": 2688260,
-          "sha256": "1afa3ca209fa753125d5a5198207c2efc4060d4584b5c8d5b77d614ca7039859"
+          "bytes": 127844,
+          "sha256": "5123b8e59533d193319ac5d8e3c9cb1029b22e3016930fd31e7dca5009cfe4d7"
         },
         {
           "path": "public/assets/urban/detail-2_1.glb",
-          "bytes": 3169224,
-          "sha256": "413ed5cbce3e0c88a62d9c9be1e4c6e14deb2a229aeff158ba5e2663be3c65bd"
+          "bytes": 152300,
+          "sha256": "b3634783ae38d12d2baaecc083d009dc833c42dfbbf328befd4840e83ad7364c"
         },
         {
           "path": "public/assets/urban/detail-2_2.glb",
-          "bytes": 2943140,
-          "sha256": "2c53620220b120e6db465506aaa9ba5e9c8cab333e86f69da5c810accb2dd86f"
+          "bytes": 132824,
+          "sha256": "0d4eb0ba65d1dd2fc2ef8d72256a3196d4be66f2c11a499cb0de1a5288bb8f88"
         },
         {
           "path": "public/assets/urban/detail-2_3.glb",
-          "bytes": 2139620,
-          "sha256": "e384bcf1b05cbfea40879b0a97a8d6683d22f0415f01986e53edf940f4b1e228"
+          "bytes": 104088,
+          "sha256": "ba6f81a7a92f78fc72071375dd3cc5ab309fe47a7a474c5eaf5f966fbe2bdf52"
         },
         {
           "path": "public/assets/urban/detail-2_4.glb",
-          "bytes": 927204,
-          "sha256": "ab624cbfd878c19c0caabe2487e216a5e8d005a7234a75fd002ddc85bed3a926"
+          "bytes": 53356,
+          "sha256": "324739ab6acdd582909696c6482293d92365f3292e77ea456447cf655e2751d1"
         },
         {
           "path": "public/assets/urban/detail-2_5.glb",
@@ -1500,58 +1445,58 @@
         },
         {
           "path": "public/assets/urban/detail-3_-1.glb",
-          "bytes": 1185116,
-          "sha256": "4b0c3f291121f507a1b97431c7f1fd2ef8fd27bed3ec1a38fa37815d578f4550"
+          "bytes": 63000,
+          "sha256": "64d5cedad9cf13ebb8056e2c3b1cd7baccbe51986cdb5a4fd517f5afacb9ab91"
         },
         {
           "path": "public/assets/urban/detail-3_-2.glb",
-          "bytes": 1576504,
-          "sha256": "9fb6663359d4eda64a18da1e8c6f96b370554761668af30885f1a75eab5796eb"
+          "bytes": 81120,
+          "sha256": "2f9b5b5ab6eff7a9bc151279a77b7cbd90ea685c9ae608c0991aad71b2956312"
         },
         {
           "path": "public/assets/urban/detail-3_-3.glb",
-          "bytes": 1592708,
-          "sha256": "64197e0cff95a5e4f329457cfa75edc4df8998124a9fcc8821e4628ca75f21ef"
+          "bytes": 85292,
+          "sha256": "273ed3df072a79c8e66a8b6951332f8dd088ddb72c905566565fa8f5a2a776bc"
         },
         {
           "path": "public/assets/urban/detail-3_-4.glb",
-          "bytes": 1972580,
-          "sha256": "6b791b329bfd860eacbc02ba3ed7af76f71bfe095900731356a835374abe0b2a"
+          "bytes": 87112,
+          "sha256": "46bc248e94830714fc7d6e744ec5c9b253828368f0234563a7d3c05f50c1bae5"
         },
         {
           "path": "public/assets/urban/detail-3_-5.glb",
-          "bytes": 2845220,
-          "sha256": "f070f873d048dcf67a049422fd0b96388fa99f5b12072841a9302a16c73de2d7"
+          "bytes": 128196,
+          "sha256": "2836b38f38626bdba249498a7f6c151d692ebca774a42ecd486130f3badcc396"
         },
         {
           "path": "public/assets/urban/detail-3_-6.glb",
-          "bytes": 591544,
-          "sha256": "51db15349738b05c4797e53242c45353fdba3977e46ad66c8ccf0c94fef745b0"
+          "bytes": 34016,
+          "sha256": "3f335231e474f6ee2c4aead789208fdeeb551362b5098c9bc4f1fbc97a4bb0bc"
         },
         {
           "path": "public/assets/urban/detail-3_0.glb",
-          "bytes": 1663988,
-          "sha256": "a5d13bb8aceb9634341b064314c03ced177690d6523e9d2df43d6d9b98ab52fd"
+          "bytes": 88124,
+          "sha256": "3fcebff583c333a746a767b1a6f3bee859c87af4932ab554c46adfa6eab60086"
         },
         {
           "path": "public/assets/urban/detail-3_1.glb",
-          "bytes": 2211616,
-          "sha256": "e17779b2500cc72c27aac05fac6076f6747cfd73ad91011100dc70b3affd01cf"
+          "bytes": 101524,
+          "sha256": "b49c5708000aeefb57f07323305e2b690fcf15b5da2a27fc1423677271580b05"
         },
         {
           "path": "public/assets/urban/detail-3_2.glb",
-          "bytes": 2059700,
-          "sha256": "f119901eb9fa5259741ed72ccc7daba6a788a233c1d0a3606a248546b5a19ad6"
+          "bytes": 91792,
+          "sha256": "2d0371ba2aab306e3086090fd91aded80dc63b9ebd4ef475c23aa2e58d08668b"
         },
         {
           "path": "public/assets/urban/detail-3_3.glb",
-          "bytes": 2884824,
-          "sha256": "2c367d413255a1671ecc1f4cd8236f3e4220fbaeea1a2f9aad08842bb61838a9"
+          "bytes": 135576,
+          "sha256": "c9d5c2932924f5c49aded3654e983f007d16dec7eeb7845e654075fbc35dcaf7"
         },
         {
           "path": "public/assets/urban/detail-3_4.glb",
-          "bytes": 1582336,
-          "sha256": "0aeb1b425b10ccd6ffc2385139fcecb85ce5c7558829cc811dc025bac32866bb"
+          "bytes": 87940,
+          "sha256": "bf399c2ccc9c2dde796bb2cefc0499cd212b1a14f27965755624c3916f5ede4e"
         },
         {
           "path": "public/assets/urban/detail-3_5.glb",
@@ -1560,58 +1505,58 @@
         },
         {
           "path": "public/assets/urban/detail-4_-1.glb",
-          "bytes": 1231772,
-          "sha256": "162ebad48fb2e716b96dd7adce0ffbc1a32f0ee4ab6b17b42e50a2fca7633344"
+          "bytes": 66600,
+          "sha256": "a42b15c05a385ba1dcce422c2a0f56b580c163a285e66a3f3f8c254eca8dbdb7"
         },
         {
           "path": "public/assets/urban/detail-4_-2.glb",
-          "bytes": 950536,
-          "sha256": "4956ea13cfca7785a3c12151be3cff32b49791a635c6d6ee0035fcaab97469e6"
+          "bytes": 51484,
+          "sha256": "b4a8758e1957e534332a6e2f969a6e43ce665b09bfcf2657f155bb93abb40f52"
         },
         {
           "path": "public/assets/urban/detail-4_-3.glb",
-          "bytes": 665416,
-          "sha256": "9d6cf07e1aa4a823cdfa0c2e4bf49476678eef65a30494deb65f9cc802813e43"
+          "bytes": 33984,
+          "sha256": "c0a1ce0b7169dba82fa2865f86b38bcef34c1b69512fc9499e79a9520aaa3fda"
         },
         {
           "path": "public/assets/urban/detail-4_-4.glb",
-          "bytes": 1661392,
-          "sha256": "9f9e036b128e06cbd0caff3891ef879966a90406b052939f60af7a7a9ce91352"
+          "bytes": 81328,
+          "sha256": "83ad044a73477bcccb45ffb2779f32c1f30b21a9e61866f0eee7dbca54a536f9"
         },
         {
           "path": "public/assets/urban/detail-4_-5.glb",
-          "bytes": 2309536,
-          "sha256": "d9832eebde58be0b8dccee7d9f8227f0f4777877b4956199e322ecdf2accf218"
+          "bytes": 101280,
+          "sha256": "6c37ef89dc66210bae2d7f2536d922c291240ccd871638d8a46af66233df55fb"
         },
         {
           "path": "public/assets/urban/detail-4_-6.glb",
-          "bytes": 811216,
-          "sha256": "71f7dd1bcd58b9e356ae2080afe5065d6bee8028b9057ebdaef8f8ede89eeab8"
+          "bytes": 40916,
+          "sha256": "a65a342a473c0c32a9ff76921097715fb249ae01b0b33000814220a501b36b43"
         },
         {
           "path": "public/assets/urban/detail-4_0.glb",
-          "bytes": 1652324,
-          "sha256": "a9c45181772a9197475b0579c8d959fa079bcbe94411efcb9c68c69f47cad939"
+          "bytes": 89400,
+          "sha256": "8936b7ce508fcc538b490a4a5852430e78c9c32046b66127e927d1bf8f0cd053"
         },
         {
           "path": "public/assets/urban/detail-4_1.glb",
-          "bytes": 2404576,
-          "sha256": "dde7a780b2df0ac32e71e46eeb873ddf66e7c4559e3db96c3d38623f917da918"
+          "bytes": 114448,
+          "sha256": "283da27408b7a6adff22f56f9776582e730f9b672d01f7761df2b6c581ab4845"
         },
         {
           "path": "public/assets/urban/detail-4_2.glb",
-          "bytes": 2286496,
-          "sha256": "ccdb53c79179fdba7d719df60c330051f6ce2e37af7659b6df43003c679bc8e5"
+          "bytes": 109996,
+          "sha256": "f6c93fe18031f1af9b7343b88b2f86ee78958c643df8cdaa60fed7e28c2fe8c1"
         },
         {
           "path": "public/assets/urban/detail-4_3.glb",
-          "bytes": 2244740,
-          "sha256": "49cff3fa4b66ff47ff1b90765ad6dc7574efc78351214cb37c27fbcef160918f"
+          "bytes": 114696,
+          "sha256": "2d1fdaaf874d162add409a6c27a8dcb219e51d6c6dba63f9231c96004a6811d9"
         },
         {
           "path": "public/assets/urban/detail-4_4.glb",
-          "bytes": 666708,
-          "sha256": "c2657a87bc20c61a94432315a17bcdafb7621260715a2cf5eb5d75cb667dd0c9"
+          "bytes": 40220,
+          "sha256": "89358cfaf970bec67341b3c119ce98a0176529765c7b2f173cdabc4aa7258091"
         },
         {
           "path": "public/assets/urban/detail-4_5.glb",
@@ -1620,13 +1565,13 @@
         },
         {
           "path": "public/assets/urban/detail-5_-1.glb",
-          "bytes": 890920,
-          "sha256": "e2fafa43f11144b30a2cab750a2400d50102c2a976bdbc18f0c58536a0c30b9d"
+          "bytes": 47644,
+          "sha256": "fc7e88b4919134db432f182ca126ba87bbbea96f42f807d81df00d1652c80108"
         },
         {
           "path": "public/assets/urban/detail-5_-2.glb",
-          "bytes": 1080136,
-          "sha256": "500b314f6ea62bb5b496b2640a339abaa9ff7ebc7d302d9c48ac4ac38b691d5b"
+          "bytes": 55512,
+          "sha256": "5f3858474247c9584e2c39e50194f9b0b138fbd17da3ba28677efce240150564"
         },
         {
           "path": "public/assets/urban/detail-5_-3.glb",
@@ -1635,8 +1580,8 @@
         },
         {
           "path": "public/assets/urban/detail-5_-4.glb",
-          "bytes": 699108,
-          "sha256": "e9889bc5f391925d050448baaba571d6292669b9066fb9f39045f1dcb8f62f0c"
+          "bytes": 37044,
+          "sha256": "9e5a01f0e757c401662411df97469d76212ba2a73821b6a4d6beb4f7a628de3e"
         },
         {
           "path": "public/assets/urban/detail-5_-5.glb",
@@ -1650,18 +1595,18 @@
         },
         {
           "path": "public/assets/urban/detail-5_0.glb",
-          "bytes": 1415804,
-          "sha256": "2bad476ef389b070a45404cb01ce6b54c11621ec44274723ba685717875c8894"
+          "bytes": 70760,
+          "sha256": "7ea994087ae658588e47497c7156bf04d6a53931bdc1e4d4fdea0ab23a17a1a5"
         },
         {
           "path": "public/assets/urban/detail-5_1.glb",
-          "bytes": 1545400,
-          "sha256": "3e077013cca3ee196e1e1e25f9acf1d05f930bd57f8d293fb8a9619d19d97b35"
+          "bytes": 82824,
+          "sha256": "29f791b1d6df369366c5458f693c054f15fbe4a422c8d132b76581ee96e8b334"
         },
         {
           "path": "public/assets/urban/detail-5_2.glb",
-          "bytes": 1422928,
-          "sha256": "d99ed4926f0563ca1cb9989d4ce87ea0383e71a99249b5925fda098599dacccc"
+          "bytes": 73784,
+          "sha256": "2d31ce71387b99acb682552f77ab47e29ac2dc8e7418b084b5e9b0b32f46e868"
         },
         {
           "path": "public/assets/urban/detail-5_3.glb",
@@ -2443,8 +2388,8 @@
     {
       "name": "beijing-geodata.tar.gz",
       "optional": true,
-      "bytes": 136607457,
-      "sha256": "4aeb9dfb0e16d2eb6ae520d7afd9afe271a90b84ae75090179059600271346bf",
+      "bytes": 141976760,
+      "sha256": "9bc4796b5bf28c5393279841ffd880617bcffd2e6b684d50944cc133e315268e",
       "files": [
         {
           "path": "data/geometry.json",
@@ -2455,6 +2400,11 @@
           "path": "data/osm_beijing.json",
           "bytes": 18471439,
           "sha256": "03a2c2887be99d3b67bd34d3a2969414af0b6bb3f3760651ee1b11926a80c5ea"
+        },
+        {
+          "path": "data/palace-layout.json",
+          "bytes": 19007457,
+          "sha256": "65869995d01625e17309cd75476636aac0e0f3f264676eea97cb9179f6e14060"
         },
         {
           "path": "data/terrain/beihai-annexes.json",

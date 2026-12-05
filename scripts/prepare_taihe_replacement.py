@@ -23,7 +23,8 @@ parsed = ast.parse(source)
 layout = json.loads((ROOT / 'data/palace-layout.json').read_text())
 manifest_path = ROOT / 'public/assets/palace/manifest.json'
 live = json.loads(manifest_path.read_text())
-affected = ['central-medium.glb', 'central-high.glb', 'roof-tiles-3-5.glb']
+# The live palace assets are the taihe-v2 replacements; the pre-taihe originals were retired.
+affected = ['central-medium-taihe-v2.glb', 'central-high-taihe-v2.glb', 'roof-tiles-3-5-taihe.glb']
 paths = [manifest_path, source_path] + [ROOT / 'public/assets/palace' / p for p in affected]
 hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
 

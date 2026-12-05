@@ -2,6 +2,7 @@ import {Travel} from './travel.js?v=20261001-hosted1';
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {DRACOLoader} from 'three/addons/loaders/DRACOLoader.js';
 import {PalaceLOD} from './palace-lod.js?v=20260930-wumen1';
 import {LandmarkRenderer} from './landmark-renderer.js?v=city-depth1';
 import {RouteLandmarks} from './route-landmarks.js?v=20260930-echo1';
@@ -28,7 +29,9 @@ let islandTerrain, urban, atlasStyle, palace, routeLandmarks, enhancedRenderer, 
 let category = '全部', showNames = true, undo = null, ready = false;
 let picking=false, inspecting=false, inspectionFocus=null;
 const layers = {buildings:true,roads:true,parks:true,water:true};
-const renderer = new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,preserveDrawingBuffer:true,powerPreference:'high-performance'});
+// The drawing buffer is not preserved: the poster export re-renders and samples the
+// copied pixels, so no extra copy is paid while the camera moves.
+const renderer = new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,preserveDrawingBuffer:false,powerPreference:'high-performance'});
 renderer.setPixelRatio(Math.min(devicePixelRatio, 1.8));
 renderer.shadowMap.enabled = true; renderer.shadowMap.autoUpdate=false; renderer.shadowMap.needsUpdate=true; renderer.shadowMap.type = THREE.PCFShadowMap;
 renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.05;
@@ -42,7 +45,10 @@ scene.add(new THREE.HemisphereLight(0xf4faff,0x869367,.30));
 const daylightOffset=new THREE.Vector3(-65,80,40);
 const sun = new THREE.DirectionalLight(0xfff6e8,2.8);sun.position.copy(daylightOffset);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);
 Object.assign(sun.shadow.camera,{left:-92,right:92,top:92,bottom:-92,near:1,far:260});
-sun.shadow.bias=-.0003;sun.shadow.normalBias=.004;sun.shadow.radius=12;sun.shadow.blurSamples=12;sun.shadow.intensity=.85;scene.add(sun);scene.add(sun.target);
+sun.shadow.bias=-.0003;sun.shadow.normalBias=.004;sun.shadow.radius=12;sun.shadow.intensity=.85;scene.add(sun);scene.add(sun.target);
+// This three build (r180) reads `shadow.radius` inside the SHADOWMAP_TYPE_PCF branch,
+// so the PCF tap spread still follows it; `shadow.blurSamples` only drives the VSM
+// blur passes and stays unset while PCF shadows are used.
 const fill=new THREE.DirectionalLight(0xd6eaff,.20);fill.position.set(60,70,-90);scene.add(fill);
 const ground=new THREE.Mesh(new THREE.PlaneGeometry(2000,2000),new THREE.MeshStandardMaterial({color:0xc8dfdf,roughness:1}));
 ground.rotation.x=-Math.PI/2;ground.position.y=-1.9;ground.receiveShadow=true;scene.add(ground);
@@ -256,15 +262,34 @@ const projected=new THREE.Vector3();
 const intersects=(a,b)=>a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top;
 function project(p){projected.set(p.x,ANCHOR_HEIGHT,-p.y).project(camera);return {x:(projected.x*.5+.5)*stage.clientWidth,y:(-.5*projected.y+.5)*stage.clientHeight,z:projected.z};}
 function rectOf(element){const r=element.getBoundingClientRect(),s=stage.getBoundingClientRect();return {left:r.left-s.left-5,right:r.right-s.left+5,top:r.top-s.top-5,bottom:r.bottom-s.top+5};}
+// The overlay is rewritten on every rendered frame, so its SVG nodes are pooled
+// and reused and only their attributes change. Real road paths carry thousands
+// of points and re-parsing the whole markup each frame is the dominant cost
+// while the camera moves.
+const SVG_NS='http://www.w3.org/2000/svg';
+const svgEl=tag=>document.createElementNS(SVG_NS,tag);
+const overlayPool={paths:[],leaders:[],badges:[],groups:null};
+function overlayGroups(){
+  if(overlayPool.groups)return overlayPool.groups;
+  const paths=svgEl('g'),leaders=svgEl('g'),badges=svgEl('g');
+  overlay.append(paths,leaders,badges);overlayPool.groups={paths,leaders,badges};
+  return overlayPool.groups;
+}
+function applyAttrs(node,attrs){
+  const cache=node.__attrs||(node.__attrs={});
+  for(const key in attrs){if(cache[key]!==attrs[key]){node.setAttribute(key,attrs[key]);cache[key]=attrs[key];}}
+  for(const key in cache){if(!(key in attrs)){node.removeAttribute(key);delete cache[key];}}
+}
+function hidePoolNode(node,hidden){if(hidden&&!node.__hidden){node.setAttribute('display','none');node.__hidden=true;}else if(!hidden&&node.__hidden){node.removeAttribute('display');node.__hidden=false;}}
 function updateOverlay(){
-  const w=stage.clientWidth,h=stage.clientHeight;
+  const w=stage.clientWidth,h=stage.clientHeight,color=routeColor();
   overlay.setAttribute('viewBox',`0 0 ${w} ${h}`);
   const points=new Map(data.places.map(p=>[p.id,project(p)]));
   const occupied=[rectOf($('#route-hud')),rectOf($('.map-tools')),rectOf($('#atlas-tour-strip'))];
   if(!$('#palace-inspector').hidden)occupied.push(rectOf($('#palace-inspector')));
   if(!$('#place-info').hidden)occupied.push(rectOf($('#place-info')));
   const inFrame=r=>r.left>4&&r.right<w-4&&r.top>3&&r.bottom<h-7;
-  const pinPoints=new Map(points),pinLeaders=[],placed=[];
+  const pinPoints=new Map(points),leaders=[],placed=[];
   // Separate nearby numbered buttons in screen space, with a leader back to the
   // unchanged geographic anchor. This keeps short legs selectable on a phone.
   for(const id of metrics.stops){
@@ -326,9 +351,13 @@ function updateOverlay(){
     const dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy),nx=-dy/(len||1),ny=dx/(len||1);
     const actual=travel?.forLeg(leg.index-1);
     if(actual?.hasPath){
-      for(const segment of actual.modelPaths){const pts=segment.points.map(project);const d=pts.map((p,i)=>`${i?'L':'M'}${p.x.toFixed(2)},${p.y.toFixed(2)}`).join('');paths.push(`<path d="${d}" fill="none" stroke="white" stroke-width="8"/><path d="${d}" fill="none" stroke="${routeColor()}" stroke-width="4" ${segment.kind==='walking'&&travel.mode==='transit'?'stroke-dasharray="5 4"':''}/>`);}
-    }else paths.push(`<path class="route-segment" d="M${a.x},${a.y}L${b.x},${b.y}" stroke="white" stroke-width="8"/><path class="route-segment" d="M${a.x},${a.y}L${b.x},${b.y}" stroke="${routeColor()}" stroke-width="4" stroke-dasharray="9 5"/>`);
-    if(len>65&&!actual?.hasPath){const ax=a.x+dx*.68,ay=a.y+dy*.68,ux=dx/len,uy=dy/len;paths.push(`<path d="M${ax-ux*5+nx*3},${ay-uy*5+ny*3}L${ax},${ay}L${ax-ux*5-nx*3},${ay-uy*5-ny*3}" stroke="white" stroke-width="1.5" fill="none"/>`);}
+      for(const segment of actual.modelPaths){const pts=segment.points.map(project);const d=pts.map((p,i)=>`${i?'L':'M'}${p.x.toFixed(2)},${p.y.toFixed(2)}`).join('');
+        paths.push({d,fill:'none',stroke:'white','stroke-width':'8'});
+        paths.push({d,fill:'none',stroke:color,'stroke-width':'4',...(segment.kind==='walking'&&travel.mode==='transit'?{'stroke-dasharray':'5 4'}:{})});}
+    }else{
+      paths.push({class:'route-segment',d:`M${a.x},${a.y}L${b.x},${b.y}`,stroke:'white','stroke-width':'8'});
+      paths.push({class:'route-segment',d:`M${a.x},${a.y}L${b.x},${b.y}`,stroke:color,'stroke-width':'4','stroke-dasharray':'9 5'});}
+    if(len>65&&!actual?.hasPath){const ax=a.x+dx*.68,ay=a.y+dy*.68,ux=dx/len,uy=dy/len;paths.push({d:`M${ax-ux*5+nx*3},${ay-uy*5+ny*3}L${ax},${ay}L${ax-ux*5-nx*3},${ay-uy*5-ny*3}`,stroke:'white','stroke-width':'1.5',fill:'none'});}
     if(w<600)continue; // Small screens keep distances in the ordered route panel, not detached map badges.
     const text=`${leg.index}→${leg.index+1} · ${actual?'道路':'直线'} ${formatDistance(actual?.distance??leg.meters)}`,bw=innerWidth<760?116:132,bh=23;
     let chosen=null;
@@ -347,7 +376,35 @@ function updateOverlay(){
     badges.push(`<g data-leg="${leg.index}"><path d="M${mx},${my}L${x},${y}" stroke="${routeColor()}" stroke-opacity=".48" stroke-width="1"/><rect x="${x-bw/2}" y="${y-bh/2}" width="${bw}" height="${bh}" rx="5" fill="#fff2b9" stroke="${routeColor()}" stroke-opacity=".23" stroke-width=".7"/><text class="route-distance" x="${x}" y="${y+3.5}" text-anchor="middle" style="fill:${routeColor()}">${text}</text></g>`);
     screenLegs.push({leg,a,b,...chosen});
   }
-  overlay.innerHTML=paths.join('')+pinLeaders.join('')+badges.join('');
+  // Apply the descriptors to the pooled nodes instead of re-parsing the markup.
+  const groups=overlayGroups();
+  for(let i=0;i<paths.length;i++){
+    let node=overlayPool.paths[i];
+    if(!node){node=svgEl('path');groups.paths.appendChild(node);overlayPool.paths[i]=node;}
+    applyAttrs(node,paths[i]);hidePoolNode(node,false);
+  }
+  for(let i=paths.length;i<overlayPool.paths.length;i++)hidePoolNode(overlayPool.paths[i],true);
+  for(let i=0;i<leaders.length;i++){
+    let node=overlayPool.leaders[i];
+    if(!node){node=svgEl('g');node.append(svgEl('path'),svgEl('circle'),svgEl('path'));groups.leaders.appendChild(node);overlayPool.leaders[i]=node;}
+    const spec=leaders[i],kids=node.children;
+    applyAttrs(kids[0],spec.line);applyAttrs(kids[1],spec.dot);applyAttrs(kids[2],spec.edge);
+    hidePoolNode(node,false);
+  }
+  for(let i=leaders.length;i<overlayPool.leaders.length;i++)hidePoolNode(overlayPool.leaders[i],true);
+  for(let i=0;i<badges.length;i++){
+    let node=overlayPool.badges[i];
+    if(!node){node=svgEl('g');node.append(svgEl('path'),svgEl('rect'),svgEl('text'));groups.badges.appendChild(node);overlayPool.badges[i]=node;}
+    const spec=badges[i],kids=node.children;
+    applyAttrs(node,{'data-leg':spec.leg});
+    applyAttrs(kids[0],{d:`M${spec.mx},${spec.my}L${spec.x},${spec.y}`,stroke:spec.color,'stroke-opacity':'.48','stroke-width':'1'});
+    applyAttrs(kids[1],{x:spec.x-spec.bw/2,y:spec.y-spec.bh/2,width:spec.bw,height:spec.bh,rx:5,fill:'#fff2b9',stroke:spec.color,'stroke-opacity':'.23','stroke-width':'.7'});
+    applyAttrs(kids[2],{class:'route-distance',x:spec.x,y:spec.y+3.5,'text-anchor':'middle'});
+    if(node.__label!==spec.label){kids[2].textContent=spec.label;node.__label=spec.label;}
+    if(node.__fill!==spec.color){kids[2].style.fill=spec.color;node.__fill=spec.color;}
+    hidePoolNode(node,false);
+  }
+  for(let i=badges.length;i<overlayPool.badges.length;i++)hidePoolNode(overlayPool.badges[i],true);
   $('#compass-needle').style.transform=`rotate(${-controls.getAzimuthalAngle()*180/Math.PI}deg)`;
   $('#map-scale').textContent=metrics.stops.length>1?`${metrics.legs.length} 段 · ${travel?.legs.some(l=>l.route?.hasPath)?'百度路线 / 未计算段为直线':'直线示意'}`:'景点代表点 · WGS84';
 }
@@ -369,6 +426,14 @@ async function copyPlan(){
   try{await navigator.clipboard.writeText(text);toast('已复制行程与每段直线距离');}catch{const blob=new Blob([text],{type:'text/plain;charset=utf-8'});download(blob,`北京行程_${day}.txt`);toast('已保存行程文本');}
 }
 function download(blob,filename){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);}
+// Counts how many of nine sampled points of the copied map are not black, so a
+// lost drawing buffer is detected instead of shipping an empty poster.
+function mapPixelSample(map){
+  const ctx=map.getContext('2d'),w=map.width,h=map.height,points=[[.5,.5],[.2,.2],[.8,.2],[.2,.8],[.8,.8],[.5,.15],[.5,.85],[.15,.5],[.85,.5]];
+  let lit=0;
+  for(const [fx,fy] of points){const d=ctx.getImageData(Math.floor(fx*w),Math.floor(fy*h),1,1).data;if(d[0]+d[1]+d[2]>12)lit++;}
+  return lit;
+}
 async function capture(){
   if(!ready)return;
   const trace=step=>{if(new URLSearchParams(location.search).has('qa'))console.info('Poster export:',step);};trace('start');
@@ -403,6 +468,10 @@ async function capture(){
       fitSunToCamera(exportCamera,center);renderer.shadowMap.needsUpdate=true;
       renderer.setPixelRatio(1);renderer.setSize(map.width,map.height,false);renderer.render(scene,exportCamera);
       map.getContext('2d').drawImage(canvas,0,0);trace('map rendered');
+      // The drawing buffer is not preserved, so it is cleared once the frame has
+      // been composited. The copy above runs in the same task and stays valid,
+      // but a blank copy is re-rendered and copied again as a safety net.
+      if(mapPixelSample(map)===0){renderer.render(scene,exportCamera);map.getContext('2d').drawImage(canvas,0,0);trace('map re-rendered');}
     }finally{
       restoreLandmarks?.();restorePalace?.();restoreTrees?.();sun.userData.shadowKey=null;updateSun();renderer.setPixelRatio(ratio);renderer.setSize(size.x,size.y,false);needsRedraw=true;
       enhancedRenderer.render((!!palace?.near&&palace.coverage.value===1)||!!routeLandmarks?.near||!!urban?.near);
@@ -489,6 +558,21 @@ $('#about').onclick=e=>{if(e.target===$('#about')){const r=e.target.getBoundingC
 canvas.addEventListener('keydown',e=>{if(['+','='].includes(e.key)){zoom(1.2);e.preventDefault();}if(e.key==='-'){zoom(1/1.2);e.preventDefault();}if(e.key==='Home'){fitRoute();e.preventDefault();}if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){flight=null;const d=4/camera.zoom;const v=new THREE.Vector3(e.key==='ArrowLeft'?-d:e.key==='ArrowRight'?d:0,0,e.key==='ArrowUp'?-d:e.key==='ArrowDown'?d:0);controls.target.add(v);camera.position.add(v);needsRedraw=true;e.preventDefault();}});
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();toast('图形连接中断，请刷新页面重新载入');});
 
+// The city model may be re-exported with Draco compression, so it is decoded
+// when the decoder is available. A decoder failure falls back to a plain load
+// and never stops the whole map from starting.
+async function loadCityModel(onProgress){
+  const url='public/assets/beijing.glb';
+  const draco=new DRACOLoader().setDecoderPath('public/vendor/examples/jsm/libs/draco/gltf/').setWorkerLimit(2);
+  try{
+    const gltf=await new GLTFLoader().setDRACOLoader(draco).loadAsync(url,onProgress);
+    return gltf.scene;
+  }catch(e){
+    console.warn('Draco 解码失败，改用未压缩模型加载',e);
+    try{const gltf=await new GLTFLoader().loadAsync(url,onProgress);return gltf.scene;}
+    catch(e2){console.warn('城市模型加载失败，保留空场景继续启动',e2);return new THREE.Group();}
+  }finally{draco.dispose();}
+}
 async function init(){try{
   travel=new Travel({update:()=>{needsRedraw=true;if(data){renderHUD();renderPlan();}},apply:ids=>{setDraft(ids,'已采用交通顺序建议，可撤销');showTab('plan');fitPoints(draft);},add:poi=>{
     let p=data.places.find(p=>p.baiduUid&&p.baiduUid===poi.baiduUid);
@@ -504,7 +588,7 @@ async function init(){try{
   for(const p of data.places)registerPin(p);
   renderPanels();syncRoute();showTab(currentTab);
   $('#about-sources').innerHTML='<p>路线内容参考：<br>'+data.tours.map(t=>`<a href="${t.source}" target="_blank" rel="noreferrer">${t.sourceName}</a>`).join('<br>')+'</p>';
-  const gltf=await new GLTFLoader().loadAsync('public/assets/beijing.glb',e=>{if(e.total)$('#progress').style.width=`${10+e.loaded/e.total*85}%`;});city=gltf.scene;
+  city=await loadCityModel(e=>{if(e.total)$('#progress').style.width=`${10+e.loaded/e.total*85}%`;});
   city.traverse(o=>{if(!o.isMesh)return;o.castShadow=isBuilding(o.userData.layer||'')||o.userData.layer==='trees';o.receiveShadow=true;if(o.material){o.material.roughness=Math.max(o.material.roughness,.45);o.material.envMapIntensity=.3;}});
   scene.add(city);
   urban=new UrbanArchitecture({scene,city,camera,stage,invalidate:()=>{needsRedraw=true;renderer.shadowMap.needsUpdate=true;}});await urban.init();

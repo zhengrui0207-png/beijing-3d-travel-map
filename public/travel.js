@@ -1,6 +1,14 @@
 import {formatDistance,insideMap,toModelPosition} from './route-core.mjs';
 import {gcjToWgs,minutes,chooseRoute,navigationUrl,optimizeOrder,visitMinutes,routeScore} from './travel-core.mjs';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const OPTIMIZE_CONCURRENCY=3;
+// Bounded fan-out: keeps at most `limit` tasks in flight so the provider is never flooded.
+export async function runBounded(tasks,limit,isCancelled=()=>false){
+ const results=new Array(tasks.length);let cursor=0,failure=null;
+ const worker=async()=>{while(!failure&&cursor<tasks.length){if(isCancelled())return;const index=cursor++;try{results[index]=await tasks[index]();}catch(e){failure=failure||e;return;}}};
+ await Promise.all(Array.from({length:Math.max(1,Math.min(limit,tasks.length))},worker));
+ if(failure)throw failure;return results;
+}
 export class Travel {
  constructor(callbacks){
   this.cb=callbacks;this.stops=[];this.mode='walking';this.preference='fastest';this.legs=[];this.cache=new Map();this.epoch=0;this.configured=false;this.visits={};this.keepLast=true;this.budget=8;
@@ -19,7 +27,12 @@ export class Travel {
  }
  async post(path,body,signal){
   const r=await fetch('./api/travel/'+path,{method:'POST',headers:{'Content-Type':'application/json','X-Atlas-Token':this.token||''},body:JSON.stringify(body),signal});
-  let data;try{data=await r.json();}catch{throw Error('出行服务返回异常，请稍后重试。');}
+  const text=await r.text();let data=null;try{data=JSON.parse(text);}catch{data=null;}
+  if(!data||typeof data!=='object'){
+   if(r.status===429){const e=Error('请求过于频繁，正在限流，请稍后再试');e.code='RATE_LIMIT';throw e;}
+   if(r.status===502||r.status===503||r.status===504){const e=Error('出行服务暂时不可用，请稍后重试');e.code='UPSTREAM_UNAVAILABLE';throw e;}
+   const e=Error('出行服务返回异常，请稍后重试。');e.code='INVALID';throw e;
+  }
   if(!r.ok){const e=Error(data.error||'查询失败');e.code=data.code;throw e;}return data;
  }
  async diagnose(){
@@ -64,7 +77,7 @@ export class Travel {
   ${stops.length<2?'<p class="travel-message">选择至少两个地点，按行程顺序计算交通。</p>':''}
   ${all?`<div class="travel-total"><strong>${minutes(total)}</strong><span>预计交通总耗时 · ${formatDistance(this.legs.reduce((n,l)=>n+l.route.distance,0))}</span></div>`:''}
   ${this.configured&&stops.length>1?'<button class="travel-refresh" data-refresh>重新加载当前方案</button>':''}<div class="travel-legs">${this.legs.map((l,i)=>this.legHTML(l,i)).join('')}</div>
-  ${stops.length>=2?`<details class="smart-plan"><summary>智能安排行程 · 顺序建议</summary><p>固定第一站；根据百度交通耗时比较顺序，不包含开放时间校验。最多8站，最多查询56段交通。</p><label>当天可用时间 <input id="travel-budget" type="number" min="1" max="24" value="${this.budget}"> 小时</label><label><input id="travel-keep-last" type="checkbox" ${this.keepLast?'checked':''}> 保留最后一站</label><div class="visit-editor">${stops.map(p=>`<label>${esc(p.name)}<input data-visit="${esc(p.id)}" type="number" min="0" max="720" value="${this.visits[p.id]??visitMinutes(p)}">分钟</label>`).join('')}</div><button data-optimize ${!this.configured||stops.length>8||this.optimizeBusy?'disabled':''}>${this.optimizeBusy?'正在比较交通方案…':'比较顺序并给建议'}</button><p role="status">${esc(this.optimizeMessage||'游览时间取攻略建议中值，可自行修改。')}</p><div>${this.suggestionHTML()}</div></details>`:''}
+  ${stops.length>=2?`<details class="smart-plan"><summary>智能安排行程 · 顺序建议</summary><p>固定第一站；根据百度交通耗时比较顺序，不包含开放时间校验。最多8站，最多查询56段交通。</p><label>当天可用时间 <input id="travel-budget" type="number" min="1" max="24" value="${this.budget}"> 小时</label><label><input id="travel-keep-last" type="checkbox" ${this.keepLast?'checked':''}> 保留最后一站</label><div class="visit-editor">${stops.map(p=>`<label>${esc(p.name)}<input data-visit="${esc(p.id)}" type="number" min="0" max="720" value="${this.visits[p.id]??visitMinutes(p)}">分钟</label>`).join('')}</div><button data-optimize ${!this.configured||this.optimizeBusy?'disabled':''}>${this.optimizeBusy?'正在比较交通方案…':'比较顺序并给建议'}</button><p role="status">${esc(this.optimizeMessage||'游览时间取攻略建议中值，可自行修改。')}</p><div>${this.suggestionHTML()}</div></details>`:''}
   <p class="travel-disclaimer">${all?'地图实线为百度方案，虚线为步行接驳。':'未获取方案的段落仍显示直线示意。'} 公交方案含地铁与地面公交；耗时为查询时的预计值，不保证所选日期班次。园内代表点不等于入口，请在百度导航中核对通行入口。</p><a class="travel-provider" href="https://map.baidu.com" target="_blank" rel="noreferrer">出行方案 © 百度地图</a>`;
   this.panel.querySelector('#travel-preference').value=this.preference;
   if(this.smartOpen)this.panel.querySelector('.smart-plan')?.setAttribute('open','');
@@ -94,14 +107,14 @@ export class Travel {
   if(el.dataset.alternative!==undefined){const leg=this.legs[Number(el.dataset.alternative)],r=leg.route.alternatives[Number(el.value)];leg.route={...leg.route,...r,modelPaths:r.steps.filter(s=>s.path?.length).map(s=>({kind:s.kind,points:s.path.map(([lon,lat])=>{const p=gcjToWgs(lon,lat);return toModelPosition(p.lon,p.lat);})}))};this.render();this.cb.update();}
  }
  async optimize(){
-  if(this.optimizeBusy||this.stops.length>8)return;const epoch=this.epoch;this.optimizeBusy=true;this.smartOpen=true;this.optimizeMessage='正在获取有方向的交通耗时…';this.render();
-  const stops=[...this.stops],ids=stops.map(p=>p.id),matrix={};let done=0;
+  if(this.optimizeBusy)return;
+  if(this.stops.length>8){this.optimizeMessage='最多同时比较 8 个景点，请先精简行程。';this.smartOpen=true;this.render();return;}
+  const epoch=this.epoch;this.optimizeBusy=true;this.smartOpen=true;this.optimizeMessage='正在获取有方向的交通耗时…';this.render();
+  const stops=[...this.stops],ids=stops.map(p=>p.id),matrix={},signal=this.controller?.signal;let done=0;
   try{
-   for(const a of stops)for(const b of stops){
-    if(a.id===b.id)continue;if(epoch!==this.epoch)return;
-    matrix[a.id+'|'+b.id]=await this.getRoute(a,b,this.controller.signal);
-    this.optimizeMessage=`已比较 ${++done} / ${stops.length*(stops.length-1)} 段`;this.render();
-   }
+   const pairs=[];for(const a of stops)for(const b of stops)if(a.id!==b.id)pairs.push([a,b]);
+   const total=pairs.length;
+   await runBounded(pairs.map(([a,b])=>async()=>{matrix[a.id+'|'+b.id]=await this.getRoute(a,b,signal);if(epoch!==this.epoch)return;this.optimizeMessage=`已比较 ${++done} / ${total} 段`;this.render();}),OPTIMIZE_CONCURRENCY,()=>epoch!==this.epoch);
    if(epoch!==this.epoch)return;
    let order=optimizeOrder(ids,matrix,this.preference,this.keepLast);if(!order)throw Error('无法为全部景点找到完整可行顺序。');
    const score=arr=>arr.slice(1).reduce((n,id,i)=>n+routeScore(matrix[arr[i]+'|'+id],this.preference),0);

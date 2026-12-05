@@ -2,6 +2,9 @@ import importlib.util,pathlib,unittest,io,json
 from unittest.mock import patch
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('travel_api',ROOT/'travel_api.py');api=importlib.util.module_from_spec(spec);spec.loader.exec_module(api)
+class FakeClock:
+ def __init__(self,start=1000.0):self.now=start
+ def time(self):return self.now
 class AdapterTests(unittest.TestCase):
  def test_210_is_actionable_and_does_not_echo_key(self):
   with patch.object(api,'provider_opener') as opener:
@@ -44,4 +47,42 @@ class AdapterTests(unittest.TestCase):
   with patch.object(api,'key',return_value='local-test-key'),patch.object(api,'query',return_value={'result':{'routes':[{'distance':1234,'duration':900,'steps':[]}]}}) as query:
    api.route(body);api.route(body);self.assertEqual(query.call_count,1)
    params=query.call_args.args[1];self.assertEqual(params['coord_type'],'wgs84');self.assertEqual(params['ret_coordtype'],'gcj02');self.assertEqual(params['origin_uid'],'safe123')
+ def test_route_cache_hit_is_scoped_to_the_ak(self):
+  api.CACHE.clear();body={'from':{'lat':39.91,'lon':116.4},'to':{'lat':39.92,'lon':116.41},'mode':'walking'}
+  with patch.object(api,'key',return_value='local-test-key'),patch.object(api,'query',return_value={'result':{'routes':[{'distance':1234,'duration':900,'steps':[]}]}}) as query:
+   first=api.route(body);second=api.route(body)
+   self.assertEqual(query.call_count,1);self.assertEqual(first,second);self.assertEqual(first['fetchedAt'],second['fetchedAt'])
+   with patch.object(api,'key',return_value='another-test-key'):api.route(body)
+   self.assertEqual(query.call_count,2)
+ def test_route_cache_expires_after_its_ttl(self):
+  api.CACHE.clear();clock=FakeClock(1000.0);body={'from':{'lat':39.91,'lon':116.4},'to':{'lat':39.92,'lon':116.41},'mode':'walking'}
+  with patch.object(api,'key',return_value='local-test-key'),patch.object(api,'query',return_value={'result':{'routes':[{'distance':1234,'duration':900,'steps':[]}]}}) as query,patch.object(api,'time',clock):
+   api.route(body);self.assertEqual(query.call_count,1)
+   clock.now=1000.0+299;api.route(body);self.assertEqual(query.call_count,1)
+   clock.now=1000.0+301;api.route(body);self.assertEqual(query.call_count,2)
+ def test_cache_evicts_the_least_recently_used_row(self):
+  api.CACHE.clear()
+  def body(i):return {'from':{'lat':39.91+i*0.001,'lon':116.4},'to':{'lat':39.92,'lon':116.41},'mode':'walking'}
+  with patch.object(api,'CACHE_LIMIT',3),patch.object(api,'key',return_value='local-test-key'),patch.object(api,'query',return_value={'result':{'routes':[{'distance':1234,'duration':900,'steps':[]}]}}) as query:
+   for i in range(3):api.route(body(i))
+   self.assertEqual(query.call_count,3);self.assertEqual(len(api.CACHE),3)
+   api.route(body(0));self.assertEqual(query.call_count,3)
+   api.route(body(3));self.assertEqual(query.call_count,4);self.assertEqual(len(api.CACHE),3)
+   api.route(body(0));self.assertEqual(query.call_count,4)
+   api.route(body(1));self.assertEqual(query.call_count,5)
+ def test_search_results_are_cached_with_a_shorter_ttl(self):
+  api.CACHE.clear();clock=FakeClock(2000.0)
+  payload={'status':0,'results':[{'uid':'u1','name':'测试地点','address':'北京市','location':{'lng':116.4,'lat':39.9}}]}
+  with patch.object(api,'key',return_value='local-test-key'),patch.object(api,'query',return_value=payload) as query,patch.object(api,'time',clock):
+   first=api.search('天安门');second=api.search(' 天安门 ')
+   self.assertEqual(query.call_count,1);self.assertEqual(first,second);self.assertEqual(first['places'][0]['name'],'测试地点');self.assertEqual(first['provider'],'百度地图')
+   clock.now=2000.0+59;api.search('天安门');self.assertEqual(query.call_count,1)
+   clock.now=2000.0+61;api.search('天安门');self.assertEqual(query.call_count,2)
+   api.search('另一处地点');self.assertEqual(query.call_count,3)
+ def test_cache_purge_drops_only_expired_rows(self):
+  api.CACHE.clear();clock=FakeClock(3000.0)
+  with patch.object(api,'time',clock):
+   api.cache_set('short','x',60);api.cache_set('long','y',300)
+   clock.now=3061.0;api.cache_purge();self.assertEqual(len(api.CACHE),1)
+   clock.now=3301.0;api.cache_purge();self.assertEqual(len(api.CACHE),0)
 if __name__=='__main__':unittest.main()

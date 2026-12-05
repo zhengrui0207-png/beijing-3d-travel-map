@@ -10,7 +10,9 @@ spec=importlib.util.spec_from_file_location('beihai_helpers',ROOT/'scripts/build
 def build(detail):
  level='detail'if detail else'preview';s=bpy.data.scenes.get('Beihai Stupa '+level)or bpy.data.scenes.new('Beihai Stupa '+level);bpy.context.window.scene=s
  for o in list(s.objects):bpy.data.objects.remove(o,do_unlink=True)
- bpy.ops.import_scene.gltf(filepath=str(ROOT/f'public/assets/route-landmarks/beihai/{level}.glb'));bpy.context.view_layer.update()
+ # The live model now lives in beihai-detail/; the legacy route-landmarks copy was retired.
+ live=ROOT/f'public/assets/beihai-detail/{level}.glb';legacy=ROOT/f'public/assets/route-landmarks/beihai/{level}.glb'
+ bpy.ops.import_scene.gltf(filepath=str(live if live.is_file() else legacy));bpy.context.view_layer.update()
  for o in list(s.objects):
   if o.type!='MESH':continue
   o.data.transform(o.matrix_world);o.matrix_world.identity()

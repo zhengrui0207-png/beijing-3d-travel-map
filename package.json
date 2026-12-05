@@ -1,0 +1,12 @@
+{
+  "name": "beijing-3d-travel-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "一日北京 · 3D 旅行地图：静态前端 + 百度出行服务端适配",
+  "scripts": {
+    "serve": "python3 server.py --open",
+    "test": "node --test tests/*.test.mjs",
+    "test:py": "python3 -m unittest discover -s tests -p 'test_*.py'"
+  }
+}

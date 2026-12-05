@@ -1,7 +1,8 @@
 """Server-only Baidu WebAPI adapter. Coordinates entering this API are WGS84."""
-import ipaddress, json, math, os, pathlib, re, threading, time, urllib.parse, urllib.request
+import collections, ipaddress, json, math, os, pathlib, re, threading, time, urllib.parse, urllib.request
 CONFIG = pathlib.Path.home()/'.config/beijing-atlas/baidu.json'
-CACHE = {}; LOCK = threading.Lock(); UPSTREAM = threading.BoundedSemaphore(2)
+CACHE = collections.OrderedDict(); LOCK = threading.Lock(); UPSTREAM = threading.BoundedSemaphore(2)
+CACHE_LIMIT = 500; ROUTE_TTL = 300; SEARCH_TTL = 60
 class TravelError(Exception):
     def __init__(self,message,code='PROVIDER_ERROR',status=502):
         super().__init__(message);self.code=code;self.status=status
@@ -49,6 +50,30 @@ def save_key(value):
     os.chmod(CONFIG,0o600)
     with os.fdopen(fd,'w') as f:json.dump({'ak':value},f)
     with LOCK:CACHE.clear()
+
+def _purge_expired(now):
+    # Caller holds LOCK. Rows are dropped once their own tier TTL has passed.
+    for k in [k for k,(at,ttl,_) in CACHE.items() if now-at>=ttl]:del CACHE[k]
+
+def cache_purge():
+    with LOCK:_purge_expired(time.time())
+
+def cache_get(cache_key):
+    # Touching a row refreshes its LRU position; expired rows are dropped on demand.
+    with LOCK:
+        entry=CACHE.get(cache_key)
+        if entry is None:return None
+        stored_at,ttl,value=entry
+        if time.time()-stored_at>=ttl:
+            del CACHE[cache_key];return None
+        CACHE.move_to_end(cache_key);return value
+
+def cache_set(cache_key,value,ttl):
+    now=time.time()
+    with LOCK:
+        CACHE[cache_key]=(now,ttl,value);CACHE.move_to_end(cache_key)
+        if len(CACHE)>CACHE_LIMIT:_purge_expired(now)
+        while len(CACHE)>CACHE_LIMIT:CACHE.popitem(last=False)
 
 def query(path,params,ak=None):
     ak=ak or key()
@@ -119,25 +144,28 @@ def route(body):
     for field,endpoint in [('origin_uid','from'),('destination_uid','to')]:
         uid=body[endpoint].get('baiduUid')
         if isinstance(uid,str) and re.fullmatch('[A-Za-z0-9_-]{1,100}',uid):params[field]=uid
-    cache_key=(key(),mode,json.dumps(params,sort_keys=True))
-    with LOCK:cached=CACHE.get(cache_key)
-    if cached and time.time()-cached[0]<300:return cached[1]
+    cache_key=('route',key(),mode,json.dumps(params,sort_keys=True))
+    cached=cache_get(cache_key)
+    if cached is not None:return cached
     response=query('/directionlite/v1/'+mode,params)
     routes=[normalize_route(r,mode) for r in (response.get('result') or {}).get('routes',[])][:5]
     if not routes:raise TravelError('没有找到可用方案。','NO_ROUTE',422)
     result={'routes':routes,'provider':'百度地图','fetchedAt':int(time.time())}
-    with LOCK:
-        if len(CACHE)>500:CACHE.clear()
-        CACHE[cache_key]=(time.time(),result)
+    cache_set(cache_key,result,ROUTE_TTL)
     return result
 
 def search(q):
     if not isinstance(q,str) or not 1<=len(q.strip())<=80:raise TravelError('请输入1至80字的地点名称。','INVALID',400)
-    data=query('/place/v2/search',{'query':q.strip(),'region':'北京','city_limit':'true','page_size':10,'scope':1,'ret_coordtype':'gcj02ll','output':'json'})
+    term=q.strip();cache_key=('search',key(),term)
+    cached=cache_get(cache_key)
+    if cached is not None:return cached
+    data=query('/place/v2/search',{'query':term,'region':'北京','city_limit':'true','page_size':10,'scope':1,'ret_coordtype':'gcj02ll','output':'json'})
     results=[]
     for r in data.get('results',[]):
         loc=r.get('location') or {}
         if number(loc.get('lng')) is None or number(loc.get('lat')) is None:continue
         results.append({'uid':str(r.get('uid',''))[:100],'name':str(r.get('name',''))[:100],
          'address':str(r.get('address',''))[:300],'lon':loc['lng'],'lat':loc['lat'],'coordType':'gcj02'})
-    return {'places':results,'provider':'百度地图'}
+    result={'places':results,'provider':'百度地图'}
+    cache_set(cache_key,result,SEARCH_TTL)
+    return result

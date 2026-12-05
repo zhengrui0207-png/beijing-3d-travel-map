@@ -29,6 +29,8 @@ macOS 也可以双击 `启动北京地图.command`。初次启动会下载 Relea
 
 源码与模型分开发行：Git 保存代码、清单、许可及轻量验证资料，Release 提供模型／贴图和可选的地理构建数据。下载脚本验证 SHA-256，校验通过后才解包。
 
+本机服务对可压缩的静态资源（JS/CSS/JSON/GLB）按 `Accept-Encoding` 返回 gzip，HTML／JS／CSS 使用 `no-cache` 每次校验，模型与贴图缓存一天。线上 Nginx 同样开启 gzip 并对 `/public/` 目录设置缓存头。
+
 ## 配置百度出行
 
 在页面右侧点击“连接服务”，输入自己的**服务端 AK**，开通地点检索和轻量级路线规划，使用 IP 白名单校验。AK 仅保存在当前用户的 `~/.config/beijing-atlas/baidu.json`（权限 0600），不会写进前端、海报或此仓库。也支持环境变量 `BAIDU_MAP_AK`。
@@ -54,13 +56,21 @@ macOS 也可以双击 `启动北京地图.command`。初次启动会下载 Relea
 ## 开发与验证
 
 ```bash
-python3 -m unittest discover -s tests -p test_travel_api.py
-node --test tests/route-core.test.mjs tests/travel-core.test.mjs tests/route-poster.test.mjs
+npm test          # node --test tests/*.test.mjs
+npm run test:py   # python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
-完整几何验证需先运行 `python3 scripts/download_assets.py --with-data` 下载模型和可选构建数据，再运行 `node --test tests/*.test.mjs`。`scripts/` 中的 Blender 脚本用于重建具体资产；部分早期生成脚本需要相应数据工具、外部生成服务或 Blender 插件，运行现成地图不需要这些服务。
+测试全部使用仓库内资产，无需额外下载；完整几何验证需要模型与贴图在本地（首次运行 `python3 scripts/download_assets.py` 即可）。CI 会跑上面两套全量测试。
+
+`scripts/` 中的 Blender 脚本用于重建具体资产，部分早期生成脚本需要相应数据工具、外部生成服务或 Blender 插件，运行现成地图不需要这些服务；每个脚本的用途见 [scripts 索引](scripts/README.md)。
 
 目录：`public/` 前端与资产清单，`server.py` 本机 HTTP 服务，`travel_api.py` 百度服务端适配，`scripts/` 建筑生成与验证，`data/` 地理和建模参数，`tests/` 测试。
+
+## 体积与加载
+
+- 建筑模型使用 Draco 网格压缩（位置 14 位、法线 10 位、UV 14 位），浏览器端由 `DRACOLoader` 解码。
+- 故宫分区、城区街区按视口分块流式加载，先出中景再补近景细节。
+- 海报导出只保留临时绘制缓冲，避免每帧额外拷贝。
 
 ## 许可和署名
 

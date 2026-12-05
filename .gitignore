@@ -40,22 +40,29 @@ __pycache__/
 # 日志
 *.log
 
-# 3D 资产（不需要进 git）
+# Blender 中间文件
 *.blend1
 *.blend2
 *.blend3
-*.zip
-*.tar.gz
 
 # 临时
 tmp/
 temp/
 
-# 大数据文件（不进 git）
-data/tiles/
-data/urban/*.json
-data/urban-ground/*.json
-data/terrain/*.json
+# 模型与贴图（随 Release 分发，不进 git）
+*.zip
+*.tar.gz
 public/assets/*.glb
 public/assets/**/*.glb
 *.osm
+
+# 地理构建数据（构建输入与中间产物，不进 git）
+data/tiles/
+data/terrain/
+data/urban-ground/
+data/urban/records.json
+data/urban/overture-fill-records.json
+data/urban/infill-detail/
+data/geometry.json
+data/osm_beijing.json
+data/palace-layout.json

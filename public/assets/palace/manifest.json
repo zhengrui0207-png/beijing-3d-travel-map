@@ -33,13 +33,13 @@
           "triangles": 146122,
           "vertices": 158917,
           "drawCalls": 15,
-          "bytes": 7997380
+          "bytes": 751400
         },
         "high": {
           "triangles": 492436,
           "vertices": 446502,
           "drawCalls": 15,
-          "bytes": 28285580
+          "bytes": 2253392
         }
       }
     },
@@ -58,13 +58,13 @@
           "triangles": 169283,
           "vertices": 177981,
           "drawCalls": 16,
-          "bytes": 9811048
+          "bytes": 676972
         },
         "high": {
           "triangles": 441783,
           "vertices": 394632,
           "drawCalls": 16,
-          "bytes": 26508696
+          "bytes": 1677520
         }
       }
     },
@@ -83,13 +83,13 @@
           "triangles": 67923,
           "vertices": 55997,
           "drawCalls": 11,
-          "bytes": 3063208
+          "bytes": 331272
         },
         "high": {
           "triangles": 380987,
           "vertices": 235836,
           "drawCalls": 13,
-          "bytes": 17851952
+          "bytes": 1366428
         }
       }
     },
@@ -108,13 +108,13 @@
           "triangles": 86629,
           "vertices": 81005,
           "drawCalls": 15,
-          "bytes": 4483748
+          "bytes": 412764
         },
         "high": {
           "triangles": 271327,
           "vertices": 194622,
           "drawCalls": 15,
-          "bytes": 13516480
+          "bytes": 1040116
         }
       }
     },
@@ -133,13 +133,13 @@
           "triangles": 94082,
           "vertices": 81157,
           "drawCalls": 11,
-          "bytes": 4736040
+          "bytes": 449776
         },
         "high": {
           "triangles": 459846,
           "vertices": 285116,
           "drawCalls": 13,
-          "bytes": 21968760
+          "bytes": 1634248
         }
       }
     },
@@ -158,13 +158,13 @@
           "triangles": 62639,
           "vertices": 70787,
           "drawCalls": 11,
-          "bytes": 3352000
+          "bytes": 325280
         },
         "high": {
           "triangles": 286185,
           "vertices": 211480,
           "drawCalls": 13,
-          "bytes": 14418592
+          "bytes": 1140364
         }
       }
     },
@@ -183,13 +183,13 @@
           "triangles": 98047,
           "vertices": 105091,
           "drawCalls": 11,
-          "bytes": 5086816
+          "bytes": 503744
         },
         "high": {
           "triangles": 398347,
           "vertices": 315823,
           "drawCalls": 13,
-          "bytes": 20622340
+          "bytes": 1640880
         }
       }
     }
@@ -223,7 +223,7 @@
       ],
       "url": "roof-tiles-0-1.glb",
       "triangles": 103880,
-      "bytes": 4091584,
+      "bytes": 421268,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -241,7 +241,7 @@
       ],
       "url": "roof-tiles-0-2.glb",
       "triangles": 81580,
-      "bytes": 3146608,
+      "bytes": 315048,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -259,7 +259,7 @@
       ],
       "url": "roof-tiles-0-3.glb",
       "triangles": 91060,
-      "bytes": 3505748,
+      "bytes": 356756,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -277,7 +277,7 @@
       ],
       "url": "roof-tiles-0-4.glb",
       "triangles": 47324,
-      "bytes": 1539596,
+      "bytes": 180064,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -295,7 +295,7 @@
       ],
       "url": "roof-tiles-0-5.glb",
       "triangles": 114028,
-      "bytes": 4389620,
+      "bytes": 427568,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -313,7 +313,7 @@
       ],
       "url": "roof-tiles-0-6.glb",
       "triangles": 64612,
-      "bytes": 2100284,
+      "bytes": 235900,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -331,7 +331,7 @@
       ],
       "url": "roof-tiles-0-7.glb",
       "triangles": 94394,
-      "bytes": 3638492,
+      "bytes": 357216,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -349,7 +349,7 @@
       ],
       "url": "roof-tiles-0-8.glb",
       "triangles": 78802,
-      "bytes": 2563468,
+      "bytes": 308484,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -367,7 +367,7 @@
       ],
       "url": "roof-tiles-0-9.glb",
       "triangles": 108982,
-      "bytes": 4210220,
+      "bytes": 412536,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -385,7 +385,7 @@
       ],
       "url": "roof-tiles-0-10.glb",
       "triangles": 48240,
-      "bytes": 1567748,
+      "bytes": 183092,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -403,7 +403,7 @@
       ],
       "url": "roof-tiles-1-1.glb",
       "triangles": 133748,
-      "bytes": 5148504,
+      "bytes": 471028,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -421,7 +421,7 @@
       ],
       "url": "roof-tiles-1-2.glb",
       "triangles": 57884,
-      "bytes": 1881736,
+      "bytes": 212180,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -439,7 +439,7 @@
       ],
       "url": "roof-tiles-1-3.glb",
       "triangles": 94588,
-      "bytes": 3563444,
+      "bytes": 360996,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -457,7 +457,7 @@
       ],
       "url": "roof-tiles-1-4.glb",
       "triangles": 29000,
-      "bytes": 943500,
+      "bytes": 110788,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -475,7 +475,7 @@
       ],
       "url": "roof-tiles-1-5.glb",
       "triangles": 63118,
-      "bytes": 2055028,
+      "bytes": 250160,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -493,7 +493,7 @@
       ],
       "url": "roof-tiles-1-6.glb",
       "triangles": 109488,
-      "bytes": 4216292,
+      "bytes": 435608,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -511,7 +511,7 @@
       ],
       "url": "roof-tiles-1-7.glb",
       "triangles": 160636,
-      "bytes": 6201148,
+      "bytes": 619924,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -529,7 +529,7 @@
       ],
       "url": "roof-tiles-1-8.glb",
       "triangles": 118776,
-      "bytes": 4578312,
+      "bytes": 473976,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -547,7 +547,7 @@
       ],
       "url": "roof-tiles-1-9.glb",
       "triangles": 127752,
-      "bytes": 4905676,
+      "bytes": 495604,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -565,7 +565,7 @@
       ],
       "url": "roof-tiles-1-10.glb",
       "triangles": 52538,
-      "bytes": 1697600,
+      "bytes": 200080,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -601,7 +601,7 @@
       ],
       "url": "roof-tiles-2-1.glb",
       "triangles": 96996,
-      "bytes": 3774160,
+      "bytes": 377912,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -619,7 +619,7 @@
       ],
       "url": "roof-tiles-2-2.glb",
       "triangles": 72128,
-      "bytes": 2406688,
+      "bytes": 288196,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -637,7 +637,7 @@
       ],
       "url": "roof-tiles-2-3.glb",
       "triangles": 63444,
-      "bytes": 2106332,
+      "bytes": 254120,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -655,7 +655,7 @@
       ],
       "url": "roof-tiles-2-4.glb",
       "triangles": 69072,
-      "bytes": 2244356,
+      "bytes": 270868,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -673,7 +673,7 @@
       ],
       "url": "roof-tiles-2-5.glb",
       "triangles": 113942,
-      "bytes": 4381872,
+      "bytes": 436872,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -691,7 +691,7 @@
       ],
       "url": "roof-tiles-2-6.glb",
       "triangles": 121896,
-      "bytes": 4762252,
+      "bytes": 490628,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -709,7 +709,7 @@
       ],
       "url": "roof-tiles-2-7.glb",
       "triangles": 298862,
-      "bytes": 11511508,
+      "bytes": 1135512,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -727,7 +727,7 @@
       ],
       "url": "roof-tiles-2-8.glb",
       "triangles": 220684,
-      "bytes": 8499580,
+      "bytes": 858264,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -745,7 +745,7 @@
       ],
       "url": "roof-tiles-2-9.glb",
       "triangles": 240714,
-      "bytes": 9266016,
+      "bytes": 929792,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -763,7 +763,7 @@
       ],
       "url": "roof-tiles-2-10.glb",
       "triangles": 190612,
-      "bytes": 7339996,
+      "bytes": 673172,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -781,7 +781,7 @@
       ],
       "url": "roof-tiles-3-0.glb",
       "triangles": 85618,
-      "bytes": 2562668,
+      "bytes": 263364,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -800,7 +800,7 @@
       ],
       "url": "roof-tiles-3-1.glb",
       "triangles": 162616,
-      "bytes": 5768904,
+      "bytes": 490904,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -819,7 +819,7 @@
       ],
       "url": "roof-tiles-3-2.glb",
       "triangles": 86338,
-      "bytes": 3233308,
+      "bytes": 302344,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -838,7 +838,7 @@
       ],
       "url": "roof-tiles-3-4.glb",
       "triangles": 25500,
-      "bytes": 834052,
+      "bytes": 90920,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -857,7 +857,7 @@
       ],
       "url": "roof-tiles-3-5-taihe.glb",
       "triangles": 96418,
-      "bytes": 2724956,
+      "bytes": 301020,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.5
@@ -875,7 +875,7 @@
       ],
       "url": "roof-tiles-3-6.glb",
       "triangles": 75612,
-      "bytes": 2348364,
+      "bytes": 243424,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -894,7 +894,7 @@
       ],
       "url": "roof-tiles-3-7.glb",
       "triangles": 106016,
-      "bytes": 4131620,
+      "bytes": 427148,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -912,7 +912,7 @@
       ],
       "url": "roof-tiles-3-8.glb",
       "triangles": 310030,
-      "bytes": 11498928,
+      "bytes": 1116816,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -931,7 +931,7 @@
       ],
       "url": "roof-tiles-3-9.glb",
       "triangles": 135204,
-      "bytes": 5243352,
+      "bytes": 530840,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -949,7 +949,7 @@
       ],
       "url": "roof-tiles-3-10.glb",
       "triangles": 124428,
-      "bytes": 4624440,
+      "bytes": 450232,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -968,7 +968,7 @@
       ],
       "url": "roof-tiles-4-0.glb",
       "triangles": 86266,
-      "bytes": 2584220,
+      "bytes": 269604,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -987,7 +987,7 @@
       ],
       "url": "roof-tiles-4-1.glb",
       "triangles": 76228,
-      "bytes": 2401016,
+      "bytes": 271396,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -1006,7 +1006,7 @@
       ],
       "url": "roof-tiles-4-2.glb",
       "triangles": 116018,
-      "bytes": 4543516,
+      "bytes": 465900,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -1025,7 +1025,7 @@
       ],
       "url": "roof-tiles-4-3.glb",
       "triangles": 67280,
-      "bytes": 2233408,
+      "bytes": 269668,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1043,7 +1043,7 @@
       ],
       "url": "roof-tiles-4-4.glb",
       "triangles": 58916,
-      "bytes": 1947260,
+      "bytes": 238188,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -1062,7 +1062,7 @@
       ],
       "url": "roof-tiles-4-5.glb",
       "triangles": 57826,
-      "bytes": 1882380,
+      "bytes": 188232,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4,
@@ -1081,7 +1081,7 @@
       ],
       "url": "roof-tiles-4-6.glb",
       "triangles": 98644,
-      "bytes": 3859800,
+      "bytes": 399756,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1099,7 +1099,7 @@
       ],
       "url": "roof-tiles-4-7.glb",
       "triangles": 271008,
-      "bytes": 10514472,
+      "bytes": 1068212,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1117,7 +1117,7 @@
       ],
       "url": "roof-tiles-4-8.glb",
       "triangles": 312348,
-      "bytes": 12070392,
+      "bytes": 1224512,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1135,7 +1135,7 @@
       ],
       "url": "roof-tiles-4-9.glb",
       "triangles": 261716,
-      "bytes": 10091928,
+      "bytes": 1001592,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1153,7 +1153,7 @@
       ],
       "url": "roof-tiles-4-10.glb",
       "triangles": 196272,
-      "bytes": 7554604,
+      "bytes": 695104,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1171,7 +1171,7 @@
       ],
       "url": "roof-tiles-5-1.glb",
       "triangles": 89656,
-      "bytes": 3462784,
+      "bytes": 348900,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1189,7 +1189,7 @@
       ],
       "url": "roof-tiles-5-2.glb",
       "triangles": 35512,
-      "bytes": 1164208,
+      "bytes": 138948,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1207,7 +1207,7 @@
       ],
       "url": "roof-tiles-5-3.glb",
       "triangles": 33918,
-      "bytes": 1029844,
+      "bytes": 121180,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1225,7 +1225,7 @@
       ],
       "url": "roof-tiles-5-4.glb",
       "triangles": 37494,
-      "bytes": 1222184,
+      "bytes": 150012,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1243,7 +1243,7 @@
       ],
       "url": "roof-tiles-5-5.glb",
       "triangles": 85144,
-      "bytes": 3278084,
+      "bytes": 328044,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1261,7 +1261,7 @@
       ],
       "url": "roof-tiles-5-6.glb",
       "triangles": 79328,
-      "bytes": 3055652,
+      "bytes": 286192,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1279,7 +1279,7 @@
       ],
       "url": "roof-tiles-5-7.glb",
       "triangles": 294926,
-      "bytes": 11417428,
+      "bytes": 1130448,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1297,7 +1297,7 @@
       ],
       "url": "roof-tiles-5-8.glb",
       "triangles": 307188,
-      "bytes": 11856600,
+      "bytes": 1152400,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1315,7 +1315,7 @@
       ],
       "url": "roof-tiles-5-9.glb",
       "triangles": 290860,
-      "bytes": 11239036,
+      "bytes": 1115888,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1333,7 +1333,7 @@
       ],
       "url": "roof-tiles-5-10.glb",
       "triangles": 98324,
-      "bytes": 3792792,
+      "bytes": 369120,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1351,7 +1351,7 @@
       ],
       "url": "roof-tiles-6-1.glb",
       "triangles": 34104,
-      "bytes": 1109296,
+      "bytes": 135760,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1387,7 +1387,7 @@
       ],
       "url": "roof-tiles-6-3.glb",
       "triangles": 87326,
-      "bytes": 3368972,
+      "bytes": 345360,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1405,7 +1405,7 @@
       ],
       "url": "roof-tiles-6-4.glb",
       "triangles": 27492,
-      "bytes": 894520,
+      "bytes": 115704,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1423,7 +1423,7 @@
       ],
       "url": "roof-tiles-6-5.glb",
       "triangles": 199984,
-      "bytes": 7697452,
+      "bytes": 773084,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1441,7 +1441,7 @@
       ],
       "url": "roof-tiles-6-6.glb",
       "triangles": 130848,
-      "bytes": 5036904,
+      "bytes": 490144,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1459,7 +1459,7 @@
       ],
       "url": "roof-tiles-6-7.glb",
       "triangles": 122844,
-      "bytes": 4741560,
+      "bytes": 461748,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1477,7 +1477,7 @@
       ],
       "url": "roof-tiles-6-8.glb",
       "triangles": 144546,
-      "bytes": 5563968,
+      "bytes": 558284,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1495,7 +1495,7 @@
       ],
       "url": "roof-tiles-6-9.glb",
       "triangles": 222846,
-      "bytes": 8632080,
+      "bytes": 833640,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1513,7 +1513,7 @@
       ],
       "url": "roof-tiles-6-10.glb",
       "triangles": 139472,
-      "bytes": 5372716,
+      "bytes": 529020,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1531,7 +1531,7 @@
       ],
       "url": "roof-tiles-7-1.glb",
       "triangles": 57212,
-      "bytes": 1903240,
+      "bytes": 230340,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1549,7 +1549,7 @@
       ],
       "url": "roof-tiles-7-2.glb",
       "triangles": 53848,
-      "bytes": 1774960,
+      "bytes": 221032,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1567,7 +1567,7 @@
       ],
       "url": "roof-tiles-7-3.glb",
       "triangles": 104052,
-      "bytes": 4005716,
+      "bytes": 374192,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1585,7 +1585,7 @@
       ],
       "url": "roof-tiles-7-4.glb",
       "triangles": 29116,
-      "bytes": 951496,
+      "bytes": 108312,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1603,7 +1603,7 @@
       ],
       "url": "roof-tiles-7-5.glb",
       "triangles": 62292,
-      "bytes": 2024924,
+      "bytes": 240572,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1621,7 +1621,7 @@
       ],
       "url": "roof-tiles-7-6.glb",
       "triangles": 28652,
-      "bytes": 932200,
+      "bytes": 107404,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1639,7 +1639,7 @@
       ],
       "url": "roof-tiles-7-7.glb",
       "triangles": 92452,
-      "bytes": 3559316,
+      "bytes": 359956,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1657,7 +1657,7 @@
       ],
       "url": "roof-tiles-7-8.glb",
       "triangles": 63652,
-      "bytes": 2076088,
+      "bytes": 250236,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1675,7 +1675,7 @@
       ],
       "url": "roof-tiles-7-9.glb",
       "triangles": 61016,
-      "bytes": 1983472,
+      "bytes": 239584,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
@@ -1693,7 +1693,7 @@
       ],
       "url": "roof-tiles-7-10.glb",
       "triangles": 67652,
-      "bytes": 2242364,
+      "bytes": 276780,
       "tileSpacingMetres": 0.4,
       "tileSpacingRangeMetres": [
         0.4
