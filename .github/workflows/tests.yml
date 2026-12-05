@@ -3,7 +3,8 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  app:
+  core:
+    name: Core tests (no assets needed)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -14,5 +15,18 @@ jobs:
         with:
           node-version: '22'
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
-      # The full geometry suite reads the released assets that ship with the repository.
+      - run: node --test tests/route-core.test.mjs tests/travel-core.test.mjs tests/route-poster.test.mjs
+  geometry:
+    name: Geometry suite (downloads the released assets)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # Models and build data ship in the Release, so they are fetched and checksum-verified here.
+      - run: python3 scripts/download_assets.py --with-data
       - run: node --test tests/*.test.mjs
